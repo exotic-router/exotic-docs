@@ -1,0 +1,42 @@
+---
+title: "Ragas"
+description: "Use Ragas with ExoticRouter: the base URL, API key and model id to enter, and where each one goes. OpenAI-compatible API."
+head:
+  - tag: title
+    content: "Ragas setup: base URL and API key | ExoticRouter Docs"
+---
+
+Evaluates retrieval-augmented and agentic applications. Point it at ExoticRouter with a base URL and a key: here are the values, and where they go in Ragas.
+
+## What to enter {#values}
+
+| Setting | Value |
+| --- | --- |
+| Base URL | `https://api.exoticrouter.com/v1` |
+| API key | Your key, from the [API keys](/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+
+A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
+
+## Where it goes in Ragas {#where}
+
+Ragas's own documentation names the setting:
+
+:::note
+llm_factory("&lt;model>", provider="openai", client=OpenAI(api_key=..., base_url=...))
+:::
+
+## The models it can use {#models}
+
+Ragas speaks the OpenAI API, which every text model in the catalogue answers: Claude, GPT, Gemini and the rest, each by its id.
+
+The setting is described in [Ragas's own documentation](https://docs.ragas.io/en/stable/getstarted/quickstart/).
+
+## More evals and tracing {#more}
+
+- [Langfuse](/docs/integrations/langfuse/): Tracks prompts, traces, and evaluations for model applications.
+- [LangSmith](/docs/integrations/langsmith/): Traces agent runs and evaluates model application outputs.
+- [Promptfoo](/docs/integrations/promptfoo/): Compares prompts and models using repeatable evaluations.
+- [Braintrust](/docs/integrations/braintrust/): Runs experiments, evaluations, and production traces for AI applications.
+- [Arize Phoenix](/docs/integrations/arize-phoenix/): Traces and evaluates applications built with language models.
+- [Weave](/docs/integrations/weave/): Tracks and evaluates model application calls and outputs.

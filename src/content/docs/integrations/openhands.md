@@ -1,0 +1,42 @@
+---
+title: "OpenHands"
+description: "Use OpenHands with ExoticRouter: the base URL, API key and model id to enter, and where each one goes. OpenAI-compatible API."
+head:
+  - tag: title
+    content: "OpenHands setup: base URL and API key | ExoticRouter Docs"
+---
+
+Runs software engineering agents against codebases in a workspace. Point it at ExoticRouter with a base URL and a key: here are the values, and where they go in OpenHands.
+
+## What to enter {#values}
+
+| Setting | Value |
+| --- | --- |
+| Base URL | `https://api.exoticrouter.com/v1` |
+| API key | Your key, from the [API keys](/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+
+A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
+
+## Where it goes in OpenHands {#where}
+
+OpenHands's own documentation names the setting:
+
+:::note
+Settings > LLM > Advanced: Custom Model (openai/&lt;model-name>), Base URL, API Key (config.toml [llm]: model, base_url, api_key)
+:::
+
+## The models it can use {#models}
+
+OpenHands speaks the OpenAI API, which every text model in the catalogue answers: Claude, GPT, Gemini and the rest, each by its id.
+
+The setting is described in [OpenHands's own documentation](https://docs.openhands.dev/openhands/usage/llms/openai-llms).
+
+## More coding agents {#more}
+
+- [Claude Code](/docs/integrations/claude-code/): Works on a codebase from the terminal, IDE, or web.
+- [Codex](/docs/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
+- [OpenCode](/docs/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
+- [Kilo Code](/docs/integrations/kilo/): Open-source coding agent for editing and working with repositories.
+- [Qwen Code](/docs/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
+- [Gemini CLI](/docs/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.

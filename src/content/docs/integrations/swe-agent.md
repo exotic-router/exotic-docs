@@ -1,0 +1,42 @@
+---
+title: "SWE-agent"
+description: "Use SWE-agent with ExoticRouter: the base URL, API key and model id to enter, and where each one goes. OpenAI-compatible API."
+head:
+  - tag: title
+    content: "SWE-agent setup: base URL and API key | ExoticRouter Docs"
+---
+
+Gives a model a software engineering environment for repository tasks. Point it at ExoticRouter with a base URL and a key: here are the values, and where they go in SWE-agent.
+
+## What to enter {#values}
+
+| Setting | Value |
+| --- | --- |
+| Base URL | `https://api.exoticrouter.com/v1` |
+| API key | Your key, from the [API keys](/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+
+A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
+
+## Where it goes in SWE-agent {#where}
+
+SWE-agent's own documentation names the setting:
+
+:::note
+agent.model.api_base, agent.model.api_key, agent.model.name (e.g. openai/&lt;model>) in the config YAML or as --agent.model.* flags
+:::
+
+## The models it can use {#models}
+
+SWE-agent speaks the OpenAI API, which every text model in the catalogue answers: Claude, GPT, Gemini and the rest, each by its id.
+
+The setting is described in [SWE-agent's own documentation](https://swe-agent.com/latest/installation/keys/).
+
+## More coding agents {#more}
+
+- [Claude Code](/docs/integrations/claude-code/): Works on a codebase from the terminal, IDE, or web.
+- [Codex](/docs/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
+- [OpenCode](/docs/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
+- [Kilo Code](/docs/integrations/kilo/): Open-source coding agent for editing and working with repositories.
+- [Qwen Code](/docs/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
+- [Gemini CLI](/docs/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.

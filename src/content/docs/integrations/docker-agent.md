@@ -1,0 +1,46 @@
+---
+title: "Docker Agent"
+description: "Use Docker Agent with ExoticRouter: the base URL, API key and model id to enter, and where each one goes. OpenAI-compatible, Anthropic API."
+head:
+  - tag: title
+    content: "Docker Agent setup: base URL and API key | ExoticRouter Docs"
+---
+
+Defines and runs tool-using agents as a team. Point it at ExoticRouter with a base URL and a key: here are the values, and where they go in Docker Agent.
+
+## What to enter {#values}
+
+| Setting | Value |
+| --- | --- |
+| Base URL, OpenAI-compatible API | `https://api.exoticrouter.com/v1` |
+| Base URL, Anthropic API | `https://api.exoticrouter.com` |
+| API key | Your key, from the [API keys](/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+
+A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
+
+## Where it goes in Docker Agent {#where}
+
+Docker Agent's own documentation names the setting:
+
+:::note
+agent YAML: providers.&lt;name>.base_url, token_key, provider, api_type; models.&lt;name>.model
+:::
+
+## The models it can use {#models}
+
+| API | Models |
+| --- | --- |
+| OpenAI-compatible | Every text model in the catalogue |
+| Anthropic | The Claude models |
+
+The setting is described in [Docker Agent's own documentation](https://docs.docker.com/ai/docker-agent/providers/custom/).
+
+## More coding agents {#more}
+
+- [Claude Code](/docs/integrations/claude-code/): Works on a codebase from the terminal, IDE, or web.
+- [Codex](/docs/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
+- [OpenCode](/docs/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
+- [Kilo Code](/docs/integrations/kilo/): Open-source coding agent for editing and working with repositories.
+- [Qwen Code](/docs/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
+- [Gemini CLI](/docs/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.
