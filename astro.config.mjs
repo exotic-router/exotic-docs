@@ -22,7 +22,7 @@ export default defineConfig({
 				root: { label: 'English', lang: 'en' },
 				zh: { label: '简体中文', lang: 'zh-CN' },
 			},
-			customCss: ['@fontsource-variable/inter', './src/styles/custom.css'],
+			customCss: ['@fontsource-variable/inter', '@fontsource-variable/geist-mono', './src/styles/custom.css'],
 			expressiveCode: { themes: ['github-light'], useStarlightDarkModeSwitch: false },
 			components: {
 				ThemeProvider: './src/components/ThemeProvider.astro',

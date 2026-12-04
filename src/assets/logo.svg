@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256">
-  <defs>
-    <linearGradient id="iris" x1="16" y1="0" x2="48" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#8b78ff"/>
-      <stop offset="0.5" stop-color="#b9a2ff"/>
-      <stop offset="1" stop-color="#ffa257"/>
-    </linearGradient>
-  </defs>
-  <rect id="background" width="64" height="64" rx="15" fill="#0d0c12"/>
-  <g id="mark" fill="url(#iris)">
-    <rect x="16" y="17" width="32" height="7" rx="3.5"/>
-    <rect x="16" y="28.5" width="21" height="7" rx="3.5"/>
-    <rect x="16" y="40" width="32" height="7" rx="3.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 30" width="32" height="30">
+  <g fill="#5e45cd">
+    <rect x="0" y="0" width="32" height="7" rx="3.5"/>
+    <rect x="0" y="11.5" width="21" height="7" rx="3.5"/>
+    <rect x="0" y="23" width="32" height="7" rx="3.5"/>
   </g>
 </svg>
