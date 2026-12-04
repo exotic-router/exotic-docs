@@ -23,7 +23,31 @@ export default defineConfig({
 				zh: { label: '简体中文', lang: 'zh-CN' },
 			},
 			customCss: ['@fontsource-variable/inter', '@fontsource-variable/geist-mono', './src/styles/custom.css'],
-			expressiveCode: { themes: ['github-light'], useStarlightDarkModeSwitch: false },
+			expressiveCode: {
+				themes: ['github-light'],
+				useStarlightDarkModeSwitch: false,
+				// No window chrome: a title is a plain tab, as on the site.
+				defaultProps: { frame: 'code' },
+				// The site's code (exotic-web snippet.tsx): the panel gray, a hairline, 8px, 13px type.
+				styleOverrides: {
+					borderRadius: '0.5rem',
+					borderColor: 'oklch(0.922 0.003 285)',
+					codeBackground: 'oklch(0.977 0.002 285)',
+					codeFontSize: '13px',
+					codeLineHeight: '1.7',
+					uiFontSize: '0.8125rem',
+					frames: {
+						shadowColor: 'transparent',
+						editorActiveTabBackground: 'oklch(1 0 0)',
+						editorTabBarBackground: 'oklch(1 0 0)',
+						editorTabBarBorderBottomColor: 'oklch(0.922 0.003 285)',
+						editorActiveTabIndicatorTopColor: 'transparent',
+						editorActiveTabIndicatorBottomColor: 'transparent',
+						inlineButtonBorder: 'transparent',
+						inlineButtonForeground: 'oklch(0.44 0.01 285)',
+					},
+				},
+			},
 			components: {
 				Header: './src/components/Header.astro',
 				ThemeProvider: './src/components/ThemeProvider.astro',
