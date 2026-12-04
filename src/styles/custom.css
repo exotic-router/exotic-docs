@@ -1,0 +1,41 @@
+/* ExoticRouter palette (web src/app/globals.css): warm off-white neutrals, violet accent. Light only. */
+:root,
+:root[data-theme='light'] {
+	color-scheme: light;
+	--sl-font: 'Inter Variable', ui-sans-serif, system-ui, 'PingFang SC', 'Microsoft YaHei UI', 'Noto Sans SC', sans-serif;
+	--sl-font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+	--sl-color-accent-low: oklch(0.95 0.03 285);
+	--sl-color-accent: oklch(0.52 0.24 285);
+	--sl-color-accent-high: oklch(0.4 0.2 285);
+
+	--sl-color-white: oklch(0.15 0 0);
+	--sl-color-gray-1: oklch(0.22 0.004 75);
+	--sl-color-gray-2: oklch(0.36 0.005 75);
+	--sl-color-gray-3: oklch(0.5 0.006 75);
+	--sl-color-gray-4: oklch(0.66 0.005 75);
+	--sl-color-gray-5: oklch(0.89 0.004 75);
+	--sl-color-gray-6: oklch(0.95 0.004 75);
+	--sl-color-gray-7: oklch(0.975 0.002 75);
+	--sl-color-black: oklch(0.987 0.001 75);
+
+	--sl-color-bg-nav: oklch(0.987 0.001 75);
+	--sl-color-bg-sidebar: oklch(0.987 0.001 75);
+	--sl-color-hairline: oklch(0.92 0.004 75);
+	--sl-color-hairline-light: oklch(0.92 0.004 75);
+	--sl-color-hairline-shade: oklch(0.89 0.004 75);
+}
+
+h1, h2, h3 { letter-spacing: -0.02em; }
+:is(h1, h2, h3):lang(zh-CN) { letter-spacing: 0; }
+
+.sl-markdown-content code:not(:where(.not-content *)) {
+	border-radius: 0.375rem;
+	background: oklch(0.15 0 0 / 0.06);
+}
+
+.sl-markdown-content table { display: table; width: 100%; font-size: var(--sl-text-sm); }
+.sl-markdown-content th { font-weight: 500; color: var(--sl-color-gray-3); }
+
+.starlight-aside { border-radius: 0.75rem; }
+.expressive-code .frame { --ec-brdRad: 0.75rem; }
