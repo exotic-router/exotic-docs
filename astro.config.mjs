@@ -25,6 +25,7 @@ export default defineConfig({
 			customCss: ['@fontsource-variable/inter', '@fontsource-variable/geist-mono', './src/styles/custom.css'],
 			expressiveCode: { themes: ['github-light'], useStarlightDarkModeSwitch: false },
 			components: {
+				Header: './src/components/Header.astro',
 				ThemeProvider: './src/components/ThemeProvider.astro',
 				ThemeSelect: './src/components/SiteLink.astro',
 			},
