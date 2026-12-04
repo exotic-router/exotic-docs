@@ -15,6 +15,9 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: { en: 'ExoticRouter Docs', 'zh-CN': 'ExoticRouter 文档' },
+			logo: { src: './src/assets/logo.svg', alt: 'ExoticRouter' },
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/exotic-router/exotic-docs' }],
+			editLink: { baseUrl: 'https://github.com/exotic-router/exotic-docs/edit/main/' },
 			defaultLocale: 'root',
 			locales: {
 				root: { label: 'English', lang: 'en' },
