@@ -38,7 +38,7 @@ const result = await client.embeddings.create({
 console.log(result.data.length, "vectors of", result.data[0].embedding.length, "numbers");
 ```
 
-- `model` has to be an embeddings model: one whose `formats` in the [list of models](/docs/models/#list) has `embeddings`. A chat model does not answer here.
+- `model` has to be an embeddings model: one whose `formats` in the [list of models](/models/#list) has `embeddings`. A chat model does not answer here.
 - The rest of the body goes to the model untouched, `dimensions` and `encoding_format` included.
 
 ## The answer {#answer}
@@ -59,9 +59,9 @@ One vector for each input, in the order sent (the vectors above are cut short). 
 
 ## What it costs {#price}
 
-An embeddings request is charged on its input tokens at the model's `input_per_mtok`, plus the model's `per_request` if it has one. There is no output to pay for. See [Billing](/docs/billing/).
+An embeddings request is charged on its input tokens at the model's `input_per_mtok`, plus the model's `per_request` if it has one. There is no output to pay for. See [Billing](/billing/).
 
 ## Where next {#next}
 
-- [Models and ids](/docs/models/): Find the embeddings models in the list.
-- [Errors](/docs/errors/): What each status means and what to do about it.
+- [Models and ids](/models/): Find the embeddings models in the list.
+- [Errors](/errors/): What each status means and what to do about it.

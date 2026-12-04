@@ -13,8 +13,8 @@ Builds agents, teams, and workflows in Python. Point it at ExoticRouter with a b
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -34,9 +34,9 @@ The setting is described in [Agno's own documentation](https://docs.agno.com/mod
 
 ## More frameworks and sdks {#more}
 
-- [Vercel AI SDK](/docs/integrations/vercel-ai-sdk/): Connects model providers, tools, structured output, and streaming UIs.
-- [LangChain](/docs/integrations/langchain/): Provides model integrations and abstractions for building agents.
-- [OpenAI Agents SDK](/docs/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
-- [LangGraph](/docs/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
-- [LlamaIndex](/docs/integrations/llamaindex/): Builds agents and retrieval applications over external data.
-- [Claude Agent SDK](/docs/integrations/claude-agent-sdk/): Builds applications around Claude's tool-using agent loop.
+- [Vercel AI SDK](/integrations/vercel-ai-sdk/): Connects model providers, tools, structured output, and streaming UIs.
+- [LangChain](/integrations/langchain/): Provides model integrations and abstractions for building agents.
+- [OpenAI Agents SDK](/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
+- [LangGraph](/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
+- [LlamaIndex](/integrations/llamaindex/): Builds agents and retrieval applications over external data.
+- [Claude Agent SDK](/integrations/claude-agent-sdk/): Builds applications around Claude's tool-using agent loop.

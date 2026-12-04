@@ -73,13 +73,13 @@ $env:OPENAI_API_KEY = "sk-er-..."
 
 | SDK call | Models | Page |
 | --- | --- | --- |
-| `client.chat.completions.create` | Every text model | [Chat Completions](/docs/chat-completions/) |
-| `client.responses.create` | Every text model | [Responses](/docs/responses/) |
-| `client.embeddings.create` | Embeddings models | [Embeddings](/docs/embeddings/) |
-| `client.images.generate`, `client.images.edit` | Image models | [Images](/docs/images/) |
-| `client.audio.speech.create` | Speech models | [Audio](/docs/audio/) |
-| `client.audio.transcriptions.create` | Transcription models | [Audio](/docs/audio/#transcriptions) |
-| `client.models.list`, `client.models.retrieve` | The live catalogue | [Models and ids](/docs/models/#list) |
+| `client.chat.completions.create` | Every text model | [Chat Completions](/chat-completions/) |
+| `client.responses.create` | Every text model | [Responses](/responses/) |
+| `client.embeddings.create` | Embeddings models | [Embeddings](/embeddings/) |
+| `client.images.generate`, `client.images.edit` | Image models | [Images](/images/) |
+| `client.audio.speech.create` | Speech models | [Audio](/audio/) |
+| `client.audio.transcriptions.create` | Transcription models | [Audio](/audio/#transcriptions) |
+| `client.models.list`, `client.models.retrieve` | The live catalogue | [Models and ids](/models/#list) |
 
 The calls that keep things on OpenAI's side are not served: files, batches, moderations, fine-tuning, assistants, realtime sessions, and fetching a stored response.
 
@@ -109,13 +109,13 @@ for (const model of ["anthropic/claude-sonnet-5-5", "openai/gpt-6.2-astra", "goo
 ## Timeouts and retries {#retries}
 
 - The SDK retries a failed request twice by itself: on a 429, on the 5xx statuses and on a dropped connection. `max_retries` changes that.
-- Its default timeout is ten minutes. A slow [image](/docs/images/#slow) can take about that long; long text answers are better streamed.
+- Its default timeout is ten minutes. A slow [image](/images/#slow) can take about that long; long text answers are better streamed.
 
 :::note
-Fields the gateway does not read on Chat Completions are ignored rather than refused, so SDK options such as `seed` or `logprobs` do nothing here. [Chat Completions](/docs/chat-completions/#fields) lists what is read.
+Fields the gateway does not read on Chat Completions are ignored rather than refused, so SDK options such as `seed` or `logprobs` do nothing here. [Chat Completions](/chat-completions/#fields) lists what is read.
 :::
 
 ## Where next {#next}
 
-- [Chat Completions](/docs/chat-completions/): Streaming, tools, images and JSON.
-- [Integrations](/docs/integrations/): Frameworks and tools built on this SDK.
+- [Chat Completions](/chat-completions/): Streaming, tools, images and JSON.
+- [Integrations](/integrations/): Frameworks and tools built on this SDK.

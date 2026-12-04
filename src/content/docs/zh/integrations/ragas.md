@@ -13,8 +13,8 @@ head:
 | 设置 | 值 |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -34,9 +34,9 @@ Ragas 使用 OpenAI API，模型库里的每个文本模型都支持：Claude、
 
 ## 更多评测与追踪 {#more}
 
-- [Langfuse](/docs/zh/integrations/langfuse/)：为模型应用记录提示词、追踪和评测。
-- [LangSmith](/docs/zh/integrations/langsmith/)：追踪智能体的运行，评测模型应用的输出。
-- [Promptfoo](/docs/zh/integrations/promptfoo/)：用可重复的评测比较提示词和模型。
-- [Braintrust](/docs/zh/integrations/braintrust/)：为 AI 应用运行实验、评测和线上追踪。
-- [Arize Phoenix](/docs/zh/integrations/arize-phoenix/)：追踪并评测用语言模型构建的应用。
-- [Weave](/docs/zh/integrations/weave/)：记录并评测模型应用的调用和输出。
+- [Langfuse](/zh/integrations/langfuse/)：为模型应用记录提示词、追踪和评测。
+- [LangSmith](/zh/integrations/langsmith/)：追踪智能体的运行，评测模型应用的输出。
+- [Promptfoo](/zh/integrations/promptfoo/)：用可重复的评测比较提示词和模型。
+- [Braintrust](/zh/integrations/braintrust/)：为 AI 应用运行实验、评测和线上追踪。
+- [Arize Phoenix](/zh/integrations/arize-phoenix/)：追踪并评测用语言模型构建的应用。
+- [Weave](/zh/integrations/weave/)：记录并评测模型应用的调用和输出。

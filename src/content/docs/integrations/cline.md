@@ -14,8 +14,8 @@ Reads and edits project files and runs developer tools through an agent. Point i
 | --- | --- |
 | Base URL, OpenAI-compatible API | `https://api.exoticrouter.com/v1` |
 | Base URL, Anthropic API | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -32,7 +32,7 @@ A tool that adds `/v1` to the address by itself is given `https://api.exoticrout
 Any model id from the models page works in the Model ID field.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=cline) in the dashboard writes this for Cline with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=cline) in the dashboard writes this for Cline with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -46,8 +46,8 @@ The setting is described in [Cline's own documentation](https://docs.cline.bot/p
 
 ## More editors {#more}
 
-- [Continue](/docs/integrations/continue/): Runs configurable AI checks and coding workflows on repositories.
-- [Zed](/docs/integrations/zed/): Integrates coding agents and editing into a collaborative editor.
-- [VS Code](/docs/integrations/vs-code/)
-- [JetBrains AI Assistant](/docs/integrations/jetbrains-ai-assistant/): Adds code suggestions and AI chat to JetBrains IDEs.
-- [TRAE](/docs/integrations/trae/): AI development environment for planning and editing software.
+- [Continue](/integrations/continue/): Runs configurable AI checks and coding workflows on repositories.
+- [Zed](/integrations/zed/): Integrates coding agents and editing into a collaborative editor.
+- [VS Code](/integrations/vs-code/)
+- [JetBrains AI Assistant](/integrations/jetbrains-ai-assistant/): Adds code suggestions and AI chat to JetBrains IDEs.
+- [TRAE](/integrations/trae/): AI development environment for planning and editing software.

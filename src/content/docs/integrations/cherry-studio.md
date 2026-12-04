@@ -15,8 +15,8 @@ Desktop client for chatting with multiple AI providers. Point it at ExoticRouter
 | Base URL, OpenAI-compatible API | `https://api.exoticrouter.com/v1` |
 | Base URL, Anthropic API | `https://api.exoticrouter.com` |
 | Base URL, Gemini API | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -34,7 +34,7 @@ A tool that adds `/v1` to the address by itself is given `https://api.exoticrout
 Without the slash at the end, Cherry Studio may call the wrong path. The check button next to the key tests with the last model in the list, so add a model first.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=cherry-studio) in the dashboard writes this for Cherry Studio with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=cherry-studio) in the dashboard writes this for Cherry Studio with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -49,9 +49,9 @@ The setting is described in [Cherry Studio's own documentation](https://docs.che
 
 ## More chat apps {#more}
 
-- [Open WebUI](/docs/integrations/open-webui/): Self-hosted chat interface for connecting model backends.
-- [SillyTavern](/docs/integrations/sillytavern/)
-- [LibreChat](/docs/integrations/librechat/)
-- [LobeHub](/docs/integrations/lobehub/): Workspace for building and collaborating with AI agents.
-- [AnythingLLM](/docs/integrations/anythingllm/)
-- [Jan](/docs/integrations/jan/)
+- [Open WebUI](/integrations/open-webui/): Self-hosted chat interface for connecting model backends.
+- [SillyTavern](/integrations/sillytavern/)
+- [LibreChat](/integrations/librechat/)
+- [LobeHub](/integrations/lobehub/): Workspace for building and collaborating with AI agents.
+- [AnythingLLM](/integrations/anythingllm/)
+- [Jan](/integrations/jan/)

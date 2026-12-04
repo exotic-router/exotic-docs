@@ -13,8 +13,8 @@ Self-hosted chat interface for connecting model backends. Point it at ExoticRout
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -30,7 +30,7 @@ A tool that adds `/v1` to the address by itself is given `https://api.exoticrout
 The models show up in the model picker after you save. If the list stays empty, type an id from the models page into Model IDs and press the plus icon.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=open-webui) in the dashboard writes this for Open WebUI with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=open-webui) in the dashboard writes this for Open WebUI with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -41,9 +41,9 @@ The setting is described in [Open WebUI's own documentation](https://docs.openwe
 
 ## More chat apps {#more}
 
-- [SillyTavern](/docs/integrations/sillytavern/)
-- [LibreChat](/docs/integrations/librechat/)
-- [LobeHub](/docs/integrations/lobehub/): Workspace for building and collaborating with AI agents.
-- [Cherry Studio](/docs/integrations/cherry-studio/): Desktop client for chatting with multiple AI providers.
-- [AnythingLLM](/docs/integrations/anythingllm/)
-- [Jan](/docs/integrations/jan/)
+- [SillyTavern](/integrations/sillytavern/)
+- [LibreChat](/integrations/librechat/)
+- [LobeHub](/integrations/lobehub/): Workspace for building and collaborating with AI agents.
+- [Cherry Studio](/integrations/cherry-studio/): Desktop client for chatting with multiple AI providers.
+- [AnythingLLM](/integrations/anythingllm/)
+- [Jan](/integrations/jan/)

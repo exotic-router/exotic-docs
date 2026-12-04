@@ -50,13 +50,13 @@ const reply = await client.chat.completions.create({
 console.log(reply.choices[0].message.content);
 ```
 
-The Python and TypeScript samples on this page use the OpenAI SDK with its base URL set to `https://api.exoticrouter.com/v1`. [OpenAI SDK](/docs/openai-sdk/) shows the setup.
+The Python and TypeScript samples on this page use the OpenAI SDK with its base URL set to `https://api.exoticrouter.com/v1`. [OpenAI SDK](/openai-sdk/) shows the setup.
 
 ## The fields the gateway reads {#fields}
 
 | Field | Type | Description |
 | --- | --- | --- |
-| `model` | `string` **required** | A [model id](/docs/models/). Any text model. |
+| `model` | `string` **required** | A [model id](/models/). Any text model. |
 | `messages` | `array` **required** | The conversation, at least one message. Each has a `role` of `system`, `developer`, `user`, `assistant` or `tool`, and `content` as text or as a list of parts. |
 | `max_tokens` | `integer` | The longest answer allowed, in tokens. `max_completion_tokens` is read the same way and wins when both are sent. A value above the model's `max_output_tokens` is lowered to it. |
 | `temperature, top_p` | `number` | Passed to the model. |
@@ -71,7 +71,7 @@ The Python and TypeScript samples on this page use the OpenAI SDK with its base 
 Fields outside this list are ignored, not refused: `seed`, `frequency_penalty`, `presence_penalty`, `logit_bias`, `logprobs`, `user`, `metadata` and the like never reach the model. `n` may only be 1.
 :::
 
-Whether a model acts on `tools`, `response_format` or `reasoning_effort` is up to the model. Its `capabilities` in the [list of models](/docs/models/#list) are the guide.
+Whether a model acts on `tools`, `response_format` or `reasoning_effort` is up to the model. Its `capabilities` in the [list of models](/models/#list) are the guide.
 
 ## The answer {#answer}
 
@@ -103,7 +103,7 @@ Whether a model acts on `tools`, `response_format` or `reasoning_effort` is up t
 - `model` is the model's full id, whichever spelling was sent. `id` and `created` are the gateway's own.
 - `finish_reason` is `stop`, `length`, `tool_calls` or `content_filter`.
 - `message.content` is `null` when the answer is only tool calls. A model's reasoning, when it shows any, is in `message.reasoning_content`.
-- `usage.prompt_tokens` is the gateway's own count of the prompt, the same count the request is [billed](/docs/billing/) on. Reasoning tokens, when there are any, are in `usage.completion_tokens_details.reasoning_tokens`.
+- `usage.prompt_tokens` is the gateway's own count of the prompt, the same count the request is [billed](/billing/) on. Reasoning tokens, when there are any, are in `usage.completion_tokens_details.reasoning_tokens`.
 - `logprobs` is always `null`, and there is no `system_fingerprint`.
 
 ## Streaming {#streaming}
@@ -251,9 +251,9 @@ A request that is not well formed answers 400 with the code `invalid_request` an
 | `n` other than 1 is not supported. | `n` is 2 or more |
 | `max_tokens` must be a positive integer. | Zero, negative or not a number |
 
-[Errors](/docs/errors/) has every status, including what a model that is out of reach or a balance that has run out looks like.
+[Errors](/errors/) has every status, including what a model that is out of reach or a balance that has run out looks like.
 
 ## Where next {#next}
 
-- [Messages](/docs/messages/): Anthropic's own format, for the Claude models.
-- [Responses](/docs/responses/): OpenAI's Responses format, for the OpenAI models.
+- [Messages](/messages/): Anthropic's own format, for the Claude models.
+- [Responses](/responses/): OpenAI's Responses format, for the OpenAI models.

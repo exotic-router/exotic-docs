@@ -57,11 +57,11 @@ const message = await client.messages.create({
 console.log(message.content[0].type === "text" ? message.content[0].text : "");
 ```
 
-Anthropic SDK 填的网关地址不带 `/v1`，路径由它自己拼接。设置方法见 [Anthropic SDK](/docs/zh/anthropic-sdk/)。
+Anthropic SDK 填的网关地址不带 `/v1`，路径由它自己拼接。设置方法见 [Anthropic SDK](/zh/anthropic-sdk/)。
 
 ## 哪些内容会被转发 {#passed}
 
-- 必须有 `model`。所有文本模型都支持这个接口：Claude 模型原样接收请求，其他模型（`openai/gpt-6.2-astra`、Gemini 或 DeepSeek 模型等）由网关把请求转换成 Chat Completions，再以这种格式返回。网关认得的任何[写法](/docs/zh/models/#ids)都可以，包括 `claude-sonnet-5-5`。
+- 必须有 `model`。所有文本模型都支持这个接口：Claude 模型原样接收请求，其他模型（`openai/gpt-6.2-astra`、Gemini 或 DeepSeek 模型等）由网关把请求转换成 Chat Completions，再以这种格式返回。网关认得的任何[写法](/zh/models/#ids)都可以，包括 `claude-sonnet-5-5`。
 - 对 Claude 模型，请求体的其余部分会原样传给模型，包括网关不认识的字段：`system`、`tools`、`thinking`、`metadata` 等。
 - `max_tokens` 是这种格式的必填字段。
 - 请求头里，`anthropic-version` 和 `anthropic-beta` 会被转发，还有 `content-type` 和 `accept`。如果没有 `anthropic-version`，网关会使用 `2023-06-01`。其他请求头不会转发。
@@ -84,7 +84,7 @@ Anthropic SDK 填的网关地址不带 `/v1`，路径由它自己拼接。设置
 ```
 
 - 返回的是 Anthropic 的 message 对象。`model` 是模型的完整 ID，`id` 由网关生成。
-- `usage` 是模型自己的统计。[计费](/docs/zh/billing/#input)用的输入 token 数是网关自己的计数，可能与它不同。
+- `usage` 是模型自己的统计。[计费](/zh/billing/#input)用的输入 token 数是网关自己的计数，可能与它不同。
 
 ## 流式输出 {#streaming}
 
@@ -127,7 +127,7 @@ await stream.finalMessage();
 }
 ```
 
-`type` 与状态码对应：401 是 `authentication_error`，402 是 `billing_error`，429 是 `rate_limit_error`，503 是 `overloaded_error`。如果是模型自己拒绝了请求（比如不接受某个工具 schema），会返回 400 和模型给出的原因。提示词超出模型上下文时，会按 Anthropic 的原文格式说明，并附上具体数字。完整列表见[错误](/docs/zh/errors/)。
+`type` 与状态码对应：401 是 `authentication_error`，402 是 `billing_error`，429 是 `rate_limit_error`，503 是 `overloaded_error`。如果是模型自己拒绝了请求（比如不接受某个工具 schema），会返回 400 和模型给出的原因。提示词超出模型上下文时，会按 Anthropic 的原文格式说明，并附上具体数字。完整列表见[错误](/zh/errors/)。
 
 :::note
 token 计数（`/v1/messages/count_tokens`）由网关自己回答，免费：用网关自己的计数按 Claude 的分词器折算出的估计值。不提供消息批处理接口。
@@ -135,5 +135,5 @@ token 计数（`/v1/messages/count_tokens`）由网关自己回答，免费：�
 
 ## 接下来 {#next}
 
-- [Anthropic SDK](/docs/zh/anthropic-sdk/)：Python 与 TypeScript，只改 Base URL。
-- [Claude Code](/docs/zh/integrations/claude-code/)：使用这种格式的编程智能体。
+- [Anthropic SDK](/zh/anthropic-sdk/)：Python 与 TypeScript，只改 Base URL。
+- [Claude Code](/zh/integrations/claude-code/)：使用这种格式的编程智能体。

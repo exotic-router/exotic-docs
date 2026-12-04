@@ -38,7 +38,7 @@ const result = await client.embeddings.create({
 console.log(result.data.length, "vectors of", result.data[0].embedding.length, "numbers");
 ```
 
-- `model` 必须是向量嵌入模型，也就是[模型列表](/docs/zh/models/#list)里 `formats` 包含 `embeddings` 的模型。对话模型在这里不可用。
+- `model` 必须是向量嵌入模型，也就是[模型列表](/zh/models/#list)里 `formats` 包含 `embeddings` 的模型。对话模型在这里不可用。
 - 请求体的其余部分会原样传给模型，包括 `dimensions` 和 `encoding_format`。
 
 ## 返回内容 {#answer}
@@ -59,9 +59,9 @@ console.log(result.data.length, "vectors of", result.data[0].embedding.length, "
 
 ## 费用 {#price}
 
-向量嵌入请求按输入 token 数和模型的 `input_per_mtok` 计费，如果模型有 `per_request` 费用也会加上。没有输出费用。见[计费](/docs/zh/billing/)。
+向量嵌入请求按输入 token 数和模型的 `input_per_mtok` 计费，如果模型有 `per_request` 费用也会加上。没有输出费用。见[计费](/zh/billing/)。
 
 ## 接下来 {#next}
 
-- [模型与 ID](/docs/zh/models/)：在列表里找到向量嵌入模型。
-- [错误](/docs/zh/errors/)：每个状态码的含义，以及怎么处理。
+- [模型与 ID](/zh/models/)：在列表里找到向量嵌入模型。
+- [错误](/zh/errors/)：每个状态码的含义，以及怎么处理。

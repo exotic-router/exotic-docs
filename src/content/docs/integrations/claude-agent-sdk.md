@@ -13,8 +13,8 @@ Builds applications around Claude's tool-using agent loop. Point it at ExoticRou
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 ## Where it goes in Claude Agent SDK {#where}
 
@@ -32,9 +32,9 @@ The setting is described in [Claude Agent SDK's own documentation](https://code.
 
 ## More frameworks and sdks {#more}
 
-- [Vercel AI SDK](/docs/integrations/vercel-ai-sdk/): Connects model providers, tools, structured output, and streaming UIs.
-- [LangChain](/docs/integrations/langchain/): Provides model integrations and abstractions for building agents.
-- [OpenAI Agents SDK](/docs/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
-- [LangGraph](/docs/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
-- [LlamaIndex](/docs/integrations/llamaindex/): Builds agents and retrieval applications over external data.
-- [Google Agent Development Kit](/docs/integrations/google-agent-development-kit/): Builds, evaluates, and deploys agents with Google's development toolkit.
+- [Vercel AI SDK](/integrations/vercel-ai-sdk/): Connects model providers, tools, structured output, and streaming UIs.
+- [LangChain](/integrations/langchain/): Provides model integrations and abstractions for building agents.
+- [OpenAI Agents SDK](/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
+- [LangGraph](/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
+- [LlamaIndex](/integrations/llamaindex/): Builds agents and retrieval applications over external data.
+- [Google Agent Development Kit](/integrations/google-agent-development-kit/): Builds, evaluates, and deploys agents with Google's development toolkit.

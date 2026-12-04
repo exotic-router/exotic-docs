@@ -13,8 +13,8 @@ Works on a codebase from the terminal, IDE, or web. Point it at ExoticRouter wit
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 ## The config file {#config}
 
@@ -59,7 +59,7 @@ If Claude Code is not on the machine yet, this is its own installer:
 | Windows | `irm https://claude.ai/install.ps1 \| iex` |
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=claude-code) in the dashboard writes this for Claude Code with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=claude-code) in the dashboard writes this for Claude Code with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -70,9 +70,9 @@ The setting is described in [Claude Code's own documentation](https://code.claud
 
 ## More coding agents {#more}
 
-- [Codex](/docs/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
-- [OpenCode](/docs/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
-- [Kilo Code](/docs/integrations/kilo/): Open-source coding agent for editing and working with repositories.
-- [Qwen Code](/docs/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
-- [Gemini CLI](/docs/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.
-- [Goose](/docs/integrations/goose/): Runs an extensible local agent for engineering work.
+- [Codex](/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
+- [OpenCode](/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
+- [Kilo Code](/integrations/kilo/): Open-source coding agent for editing and working with repositories.
+- [Qwen Code](/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
+- [Gemini CLI](/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.
+- [Goose](/integrations/goose/): Runs an extensible local agent for engineering work.

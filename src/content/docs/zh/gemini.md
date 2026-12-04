@@ -57,13 +57,13 @@ console.log(response.text);
 ```
 
 :::note
-路径在 `/v1beta` 之下。Google 目前的 SDK 默认请求 `v1`，所以要像示例那样把 API 版本设为 `v1beta`。详情见 [Gemini SDK](/docs/zh/gemini-sdk/)。
+路径在 `/v1beta` 之下。Google 目前的 SDK 默认请求 `v1`，所以要像示例那样把 API 版本设为 `v1beta`。详情见 [Gemini SDK](/zh/gemini-sdk/)。
 :::
 
 ## 模型、密钥与请求体 {#rules}
 
 - 模型是 URL 里 `models/` 和冒号之间的部分。可以写完整 ID（带斜杠，如 `google/gemini-4-neon`），也可以只写模型名 `gemini-4-neon`。请求体里的 `model` 字段不会被读取。
-- 必须是支持这个接口的模型，也就是 Gemini 模型。其他模型请使用 [Chat Completions](/docs/zh/chat-completions/)。
+- 必须是支持这个接口的模型，也就是 Gemini 模型。其他模型请使用 [Chat Completions](/zh/chat-completions/)。
 - 密钥从 `x-goog-api-key` 读取（Google 的 SDK 发送的就是它），也可以放在 URL 的 `?key=` 里。
 - 请求体会原样传给模型：`contents`、`systemInstruction`、`tools`、`generationConfig` 等。
 
@@ -85,7 +85,7 @@ console.log(response.text);
 }
 ```
 
-返回的是 Google 自己的响应格式。`modelVersion` 是模型的完整 ID。`usageMetadata` 是模型自己的统计；[计费](/docs/zh/billing/#input)用的输入 token 数是网关自己的计数，可能与它不同。思考 token 按输出计费。
+返回的是 Google 自己的响应格式。`modelVersion` 是模型的完整 ID。`usageMetadata` 是模型自己的统计；[计费](/zh/billing/#input)用的输入 token 数是网关自己的计数，可能与它不同。思考 token 按输出计费。
 
 ## 流式输出 {#streaming}
 
@@ -134,13 +134,13 @@ for await (const chunk of stream) {
 }
 ```
 
-`status` 与 HTTP 状态码对应：401 是 `UNAUTHENTICATED`，402 是 `FAILED_PRECONDITION`，404 是 `NOT_FOUND`，429 是 `RESOURCE_EXHAUSTED`，503 是 `UNAVAILABLE`。完整列表见[错误](/docs/zh/errors/)。
+`status` 与 HTTP 状态码对应：401 是 `UNAUTHENTICATED`，402 是 `FAILED_PRECONDITION`，404 是 `NOT_FOUND`，429 是 `RESOURCE_EXHAUSTED`，503 是 `UNAVAILABLE`。完整列表见[错误](/zh/errors/)。
 
 :::note
-提供这两个操作，以及由网关自己估算、免费的 `countTokens`。`embedContent` 以及 Google 格式的模型列表会返回 404；网关自己的[模型列表](/docs/zh/models/#list)在 `/v1/models`。
+提供这两个操作，以及由网关自己估算、免费的 `countTokens`。`embedContent` 以及 Google 格式的模型列表会返回 404；网关自己的[模型列表](/zh/models/#list)在 `/v1/models`。
 :::
 
 ## 接下来 {#next}
 
-- [Gemini SDK](/docs/zh/gemini-sdk/)：把 Google 的 Gen AI 客户端指向网关。
-- [Gemini CLI](/docs/zh/integrations/gemini-cli/)：使用这种格式的编程智能体。
+- [Gemini SDK](/zh/gemini-sdk/)：把 Google 的 Gen AI 客户端指向网关。
+- [Gemini CLI](/zh/integrations/gemini-cli/)：使用这种格式的编程智能体。

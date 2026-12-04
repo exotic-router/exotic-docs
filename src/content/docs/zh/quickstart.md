@@ -10,8 +10,8 @@ head:
 
 ## 获取密钥 {#key}
 
-1. [创建账号](/zh/signup/)。额度是预付费的，没有订阅：在[账单](/zh/dashboard/billing/)页面充值。
-2. 在 [API 密钥](/zh/dashboard/keys/)页面创建一个密钥。
+1. [创建账号](https://exoticrouter.com/zh/signup/)。额度是预付费的，没有订阅：在[账单](https://exoticrouter.com/zh/dashboard/billing/)页面充值。
+2. 在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面创建一个密钥。
 3. 别把密钥写进代码。这些页面里的示例都从环境变量 `EXOTIC_API_KEY` 读取它。
 
 ```sh title="Shell"
@@ -67,7 +67,7 @@ const reply = await client.chat.completions.create({
 console.log(reply.choices[0].message.content);
 ```
 
-模型用它的 ID 来指定，格式是 `厂商/模型`。把 `anthropic/claude-sonnet-5-5` 换成 `openai/gpt-6.2-astra`、`google/gemini-4-neon`，或[模型页面](/zh/models/)上的任意 ID，同一个请求就会发给那个模型。
+模型用它的 ID 来指定，格式是 `厂商/模型`。把 `anthropic/claude-sonnet-5-5` 换成 `openai/gpt-6.2-astra`、`google/gemini-4-neon`，或[模型页面](https://exoticrouter.com/zh/models/)上的任意 ID，同一个请求就会发给那个模型。
 
 ## 流式输出 {#stream}
 
@@ -112,17 +112,17 @@ curl -N https://api.exoticrouter.com/v1/chat/completions \
 
 | SDK | Base URL | 模型 |
 | --- | --- | --- |
-| [OpenAI](/docs/zh/openai-sdk/) | `https://api.exoticrouter.com/v1` | 所有模型 |
-| [Anthropic](/docs/zh/anthropic-sdk/) | `https://api.exoticrouter.com` | Claude 模型 |
-| [Gemini](/docs/zh/gemini-sdk/) | `https://api.exoticrouter.com` | Gemini 模型 |
+| [OpenAI](/zh/openai-sdk/) | `https://api.exoticrouter.com/v1` | 所有模型 |
+| [Anthropic](/zh/anthropic-sdk/) | `https://api.exoticrouter.com` | Claude 模型 |
+| [Gemini](/zh/gemini-sdk/) | `https://api.exoticrouter.com` | Gemini 模型 |
 
 :::note
-在用编程智能体或编辑器？[集成](/docs/zh/integrations/)里有每个工具的设置方法。
+在用编程智能体或编辑器？[集成](/zh/integrations/)里有每个工具的设置方法。
 :::
 
 ## 接下来 {#next}
 
-- [模型与 ID](/docs/zh/models/)：模型怎么命名，怎么列出当前可用的模型。
-- [Chat Completions](/docs/zh/chat-completions/)：工具调用、图像、流式输出，以及这种格式的其余部分。
-- [计费与余额](/docs/zh/billing/)：请求如何计价，以及查询余额。
-- [错误](/docs/zh/errors/)：每个状态码的含义，以及怎么处理。
+- [模型与 ID](/zh/models/)：模型怎么命名，怎么列出当前可用的模型。
+- [Chat Completions](/zh/chat-completions/)：工具调用、图像、流式输出，以及这种格式的其余部分。
+- [计费与余额](/zh/billing/)：请求如何计价，以及查询余额。
+- [错误](/zh/errors/)：每个状态码的含义，以及怎么处理。

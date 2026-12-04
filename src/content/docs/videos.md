@@ -35,7 +35,7 @@ The answer comes at once and describes the job:
 }
 ```
 
-- `model` has to be a video model: one whose `formats` in the [list of models](/docs/models/#list) has `videos`. The rest of the body, such as the length asked for, goes to the model; which fields a model acts on depends on the model.
+- `model` has to be a video model: one whose `formats` in the [list of models](/models/#list) has `videos`. The rest of the body, such as the length asked for, goes to the model; which fields a model acts on depends on the model.
 - Keep the `id` exactly as it came. It is long, and it is the only way back to the video.
 
 ## Ask how it is doing {#status}
@@ -117,7 +117,7 @@ if (job.status === "completed") {
 ## Good to know {#rules}
 
 - Asking for a video's status or file takes a key of the account that started it, sent in a header. Any other key, or an id that is not whole, answers 404.
-- Each status call counts toward the key's [rate limit](/docs/rate-limits/). Asking every ten seconds or so is plenty.
+- Each status call counts toward the key's [rate limit](/rate-limits/). Asking every ten seconds or so is plenty.
 - A finished video is kept for some days, not for good. Download it once it is done.
 - There is no call to list, cancel or delete videos.
 
@@ -126,10 +126,10 @@ if (job.status === "completed") {
 Nothing is charged when a video is started. It is charged once, when it completes; a video that fails, or is not done within 30 minutes, costs nothing.
 
 :::note
-To start, the balance has to cover the most the video could cost. What is charged on completion is the actual cost, never more than was held. See [Billing](/docs/billing/#held).
+To start, the balance has to cover the most the video could cost. What is charged on completion is the actual cost, never more than was held. See [Billing](/billing/#held).
 :::
 
 ## Where next {#next}
 
-- [Images](/docs/images/): Make a picture, or change one.
-- [Audio](/docs/audio/): Text to speech and speech to text.
+- [Images](/images/): Make a picture, or change one.
+- [Audio](/audio/): Text to speech and speech to text.

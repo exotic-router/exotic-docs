@@ -73,13 +73,13 @@ $env:OPENAI_API_KEY = "sk-er-..."
 
 | SDK 调用 | 模型 | 文档 |
 | --- | --- | --- |
-| `client.chat.completions.create` | 所有文本模型 | [Chat Completions](/docs/zh/chat-completions/) |
-| `client.responses.create` | 所有文本模型 | [Responses](/docs/zh/responses/) |
-| `client.embeddings.create` | 向量嵌入模型 | [Embeddings](/docs/zh/embeddings/) |
-| `client.images.generate`, `client.images.edit` | 图像模型 | [Images](/docs/zh/images/) |
-| `client.audio.speech.create` | 语音合成模型 | [Audio](/docs/zh/audio/) |
-| `client.audio.transcriptions.create` | 语音转写模型 | [Audio](/docs/zh/audio/#transcriptions) |
-| `client.models.list`, `client.models.retrieve` | 当前的模型库 | [Models and ids](/docs/zh/models/#list) |
+| `client.chat.completions.create` | 所有文本模型 | [Chat Completions](/zh/chat-completions/) |
+| `client.responses.create` | 所有文本模型 | [Responses](/zh/responses/) |
+| `client.embeddings.create` | 向量嵌入模型 | [Embeddings](/zh/embeddings/) |
+| `client.images.generate`, `client.images.edit` | 图像模型 | [Images](/zh/images/) |
+| `client.audio.speech.create` | 语音合成模型 | [Audio](/zh/audio/) |
+| `client.audio.transcriptions.create` | 语音转写模型 | [Audio](/zh/audio/#transcriptions) |
+| `client.models.list`, `client.models.retrieve` | 当前的模型库 | [Models and ids](/zh/models/#list) |
 
 那些需要在 OpenAI 一侧保存数据的调用不提供：文件、批处理、内容审核、微调、assistants、实时会话，以及获取已存储的 response。
 
@@ -109,13 +109,13 @@ for (const model of ["anthropic/claude-sonnet-5-5", "openai/gpt-6.2-astra", "goo
 ## 超时与重试 {#retries}
 
 - SDK 会自动重试失败的请求两次：遇到 429、5xx 状态码或连接中断时。可以用 `max_retries` 调整。
-- 默认超时时间是十分钟。耗时较长的[图像生成](/docs/zh/images/#slow)可能需要这么久；较长的文本回答建议使用流式输出。
+- 默认超时时间是十分钟。耗时较长的[图像生成](/zh/images/#slow)可能需要这么久；较长的文本回答建议使用流式输出。
 
 :::note
-Chat Completions 上网关不读取的字段会被忽略而不是报错，所以 `seed`、`logprobs` 这类 SDK 选项在这里不起作用。网关读取哪些字段见 [Chat Completions](/docs/zh/chat-completions/#fields)。
+Chat Completions 上网关不读取的字段会被忽略而不是报错，所以 `seed`、`logprobs` 这类 SDK 选项在这里不起作用。网关读取哪些字段见 [Chat Completions](/zh/chat-completions/#fields)。
 :::
 
 ## 接下来 {#next}
 
-- [Chat Completions](/docs/zh/chat-completions/)：流式输出、工具调用、图像和 JSON。
-- [集成](/docs/zh/integrations/)：基于这个 SDK 的框架和工具。
+- [Chat Completions](/zh/chat-completions/)：流式输出、工具调用、图像和 JSON。
+- [集成](/zh/integrations/)：基于这个 SDK 的框架和工具。

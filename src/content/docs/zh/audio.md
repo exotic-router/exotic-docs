@@ -44,7 +44,7 @@ const speech = await client.audio.speech.create({
 fs.writeFileSync("speech.mp3", Buffer.from(await speech.arrayBuffer()));
 ```
 
-- `model` 必须是语音合成模型，也就是[模型列表](/docs/zh/models/#list)里 `formats` 包含 `speech` 的模型。
+- `model` 必须是语音合成模型，也就是[模型列表](/zh/models/#list)里 `formats` 包含 `speech` 的模型。
 - 返回的就是音频本身，边生成边发送，并带有相应的内容类型（MP3 是 `audio/mpeg`）。请求体的其余部分（比如 `voice` 和输出格式）会传给模型。
 
 ## 语音转文本 {#transcriptions}
@@ -96,9 +96,9 @@ console.log(transcript.text);
 - 转写在模型提供 token 统计时按 token 计价，否则按录音时长（以秒计）计价。
 - 如果模型有 `per_request` 费用，每次请求会加收一次。
 
-完整说明见[计费](/docs/zh/billing/)。
+完整说明见[计费](/zh/billing/)。
 
 ## 接下来 {#next}
 
-- [向量嵌入](/docs/zh/embeddings/)：把文本变成向量。
-- [OpenAI SDK](/docs/zh/openai-sdk/)：这些示例使用的客户端。
+- [向量嵌入](/zh/embeddings/)：把文本变成向量。
+- [OpenAI SDK](/zh/openai-sdk/)：这些示例使用的客户端。

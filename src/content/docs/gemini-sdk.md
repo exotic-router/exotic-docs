@@ -67,7 +67,7 @@ Set the API version. The gateway serves Google's format under `/v1beta`, and cur
 
 This API serves the Gemini models. Name one the way Google's API does, by its name alone: `gemini-4-neon`. The answer's `modelVersion` is the model's full id, `google/gemini-4-neon`.
 
-For any other model, Claude or GPT or DeepSeek, use the [OpenAI SDK](/docs/openai-sdk/): every text model answers Chat Completions, the Gemini models included.
+For any other model, Claude or GPT or DeepSeek, use the [OpenAI SDK](/openai-sdk/): every text model answers Chat Completions, the Gemini models included.
 
 ## What you can call {#calls}
 
@@ -77,7 +77,7 @@ For any other model, Claude or GPT or DeepSeek, use the [OpenAI SDK](/docs/opena
 | `models.generate_content_stream` / `models.generateContentStream` | Yes |
 | `models.count_tokens` / `models.countTokens` | Yes, an estimate counted by the gateway, free |
 | `models.embed_content` | No |
-| `models.list` | No; read the gateway's own [list of models](/docs/models/#list) |
+| `models.list` | No; read the gateway's own [list of models](/models/#list) |
 | `Files, caches, tunings, live sessions` | No |
 
 The body of a request reaches the model as the SDK builds it: system instructions, tools, thinking and the generation config.
@@ -104,7 +104,7 @@ for await (const chunk of stream) {
 
 ## Tools that read the environment {#env}
 
-Gemini CLI and other tools built on Google's SDK take the address and the key from the environment. [Gemini CLI](/docs/integrations/gemini-cli/) has the full setup.
+Gemini CLI and other tools built on Google's SDK take the address and the key from the environment. [Gemini CLI](/integrations/gemini-cli/) has the full setup.
 
 ```sh title="Shell"
 export GOOGLE_GEMINI_BASE_URL="https://api.exoticrouter.com"
@@ -118,5 +118,5 @@ $env:GEMINI_API_KEY = "sk-er-..."
 
 ## Where next {#next}
 
-- [Gemini](/docs/gemini/): The endpoints this SDK calls.
-- [Errors](/docs/errors/): How errors are shaped on this API.
+- [Gemini](/gemini/): The endpoints this SDK calls.
+- [Errors](/errors/): How errors are shaped on this API.

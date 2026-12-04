@@ -18,103 +18,103 @@ head:
 
 ## 编程智能体 {#agents}
 
-- [Claude Code](/docs/zh/integrations/claude-code/)：Anthropic
-- [Codex](/docs/zh/integrations/openai-codex/)：OpenAI
-- [OpenCode](/docs/zh/integrations/opencode/)：OpenAI · Anthropic
-- [Kilo Code](/docs/zh/integrations/kilo/)：OpenAI · Anthropic
-- [Qwen Code](/docs/zh/integrations/qwen-code/)：OpenAI · Anthropic · Gemini
-- [Gemini CLI](/docs/zh/integrations/gemini-cli/)：Gemini
-- [Goose](/docs/zh/integrations/goose/)：OpenAI · Anthropic
-- [Aider](/docs/zh/integrations/aider/)：OpenAI
-- [Pi](/docs/zh/integrations/pi-coding-agent/)：OpenAI · Anthropic · Gemini
-- [Oh My Pi](/docs/zh/integrations/oh-my-pi/)：OpenAI
-- [Droid](/docs/zh/integrations/factory-droid/)：OpenAI · Anthropic
-- [Crush](/docs/zh/integrations/crush/)：OpenAI
-- [GitHub Copilot CLI](/docs/zh/integrations/github-copilot/)：OpenAI · Anthropic
-- [Command Code](/docs/zh/integrations/command-code/)：OpenAI
-- [OpenClaw](/docs/zh/integrations/openclaw/)：OpenAI · Anthropic · Gemini
-- [Hermes Agent](/docs/zh/integrations/hermes-agent/)：OpenAI · Anthropic
-- [Mistral Vibe](/docs/zh/integrations/mistral-vibe/)：OpenAI · Anthropic
-- [Kimi Code](/docs/zh/integrations/kimi-code/)：OpenAI · Anthropic · Gemini
-- [Open Interpreter](/docs/zh/integrations/open-interpreter/)：OpenAI · Anthropic
-- [Amp](/docs/zh/integrations/amp/)：OpenAI
-- [OpenHands](/docs/zh/integrations/openhands/)：OpenAI
-- [SWE-agent](/docs/zh/integrations/swe-agent/)：OpenAI
-- [mini-SWE-agent](/docs/zh/integrations/mini-swe-agent/)：OpenAI
-- [Deep Agents](/docs/zh/integrations/deep-agents/)：OpenAI · Anthropic
-- [fast-agent](/docs/zh/integrations/fast-agent/)：OpenAI · Anthropic
-- [Docker Agent](/docs/zh/integrations/docker-agent/)：OpenAI · Anthropic
-- [Claude Agent for ACP](/docs/zh/integrations/claude-agent-for-acp/)：Anthropic
-- [Pi ACP adapter](/docs/zh/integrations/pi-acp-adapter/)：OpenAI · Anthropic · Gemini
-- [VT Code](/docs/zh/integrations/vt-code/)：OpenAI · Anthropic
+- [Claude Code](/zh/integrations/claude-code/)：Anthropic
+- [Codex](/zh/integrations/openai-codex/)：OpenAI
+- [OpenCode](/zh/integrations/opencode/)：OpenAI · Anthropic
+- [Kilo Code](/zh/integrations/kilo/)：OpenAI · Anthropic
+- [Qwen Code](/zh/integrations/qwen-code/)：OpenAI · Anthropic · Gemini
+- [Gemini CLI](/zh/integrations/gemini-cli/)：Gemini
+- [Goose](/zh/integrations/goose/)：OpenAI · Anthropic
+- [Aider](/zh/integrations/aider/)：OpenAI
+- [Pi](/zh/integrations/pi-coding-agent/)：OpenAI · Anthropic · Gemini
+- [Oh My Pi](/zh/integrations/oh-my-pi/)：OpenAI
+- [Droid](/zh/integrations/factory-droid/)：OpenAI · Anthropic
+- [Crush](/zh/integrations/crush/)：OpenAI
+- [GitHub Copilot CLI](/zh/integrations/github-copilot/)：OpenAI · Anthropic
+- [Command Code](/zh/integrations/command-code/)：OpenAI
+- [OpenClaw](/zh/integrations/openclaw/)：OpenAI · Anthropic · Gemini
+- [Hermes Agent](/zh/integrations/hermes-agent/)：OpenAI · Anthropic
+- [Mistral Vibe](/zh/integrations/mistral-vibe/)：OpenAI · Anthropic
+- [Kimi Code](/zh/integrations/kimi-code/)：OpenAI · Anthropic · Gemini
+- [Open Interpreter](/zh/integrations/open-interpreter/)：OpenAI · Anthropic
+- [Amp](/zh/integrations/amp/)：OpenAI
+- [OpenHands](/zh/integrations/openhands/)：OpenAI
+- [SWE-agent](/zh/integrations/swe-agent/)：OpenAI
+- [mini-SWE-agent](/zh/integrations/mini-swe-agent/)：OpenAI
+- [Deep Agents](/zh/integrations/deep-agents/)：OpenAI · Anthropic
+- [fast-agent](/zh/integrations/fast-agent/)：OpenAI · Anthropic
+- [Docker Agent](/zh/integrations/docker-agent/)：OpenAI · Anthropic
+- [Claude Agent for ACP](/zh/integrations/claude-agent-for-acp/)：Anthropic
+- [Pi ACP adapter](/zh/integrations/pi-acp-adapter/)：OpenAI · Anthropic · Gemini
+- [VT Code](/zh/integrations/vt-code/)：OpenAI · Anthropic
 
 ## 编辑器 {#editors}
 
-- [Cline](/docs/zh/integrations/cline/)：OpenAI · Anthropic
-- [Continue](/docs/zh/integrations/continue/)：OpenAI
-- [Zed](/docs/zh/integrations/zed/)：OpenAI · Anthropic
-- [VS Code](/docs/zh/integrations/vs-code/)：OpenAI
-- [JetBrains AI Assistant](/docs/zh/integrations/jetbrains-ai-assistant/)：OpenAI
-- [TRAE](/docs/zh/integrations/trae/)：OpenAI · Anthropic
+- [Cline](/zh/integrations/cline/)：OpenAI · Anthropic
+- [Continue](/zh/integrations/continue/)：OpenAI
+- [Zed](/zh/integrations/zed/)：OpenAI · Anthropic
+- [VS Code](/zh/integrations/vs-code/)：OpenAI
+- [JetBrains AI Assistant](/zh/integrations/jetbrains-ai-assistant/)：OpenAI
+- [TRAE](/zh/integrations/trae/)：OpenAI · Anthropic
 
 ## 聊天应用 {#chat}
 
-- [Open WebUI](/docs/zh/integrations/open-webui/)：OpenAI
-- [SillyTavern](/docs/zh/integrations/sillytavern/)：OpenAI
-- [LibreChat](/docs/zh/integrations/librechat/)：OpenAI
-- [LobeHub](/docs/zh/integrations/lobehub/)：OpenAI · Anthropic · Gemini
-- [Cherry Studio](/docs/zh/integrations/cherry-studio/)：OpenAI · Anthropic · Gemini
-- [AnythingLLM](/docs/zh/integrations/anythingllm/)：OpenAI
-- [Jan](/docs/zh/integrations/jan/)：OpenAI
-- [Chatbox](/docs/zh/integrations/chatbox/)：OpenAI
+- [Open WebUI](/zh/integrations/open-webui/)：OpenAI
+- [SillyTavern](/zh/integrations/sillytavern/)：OpenAI
+- [LibreChat](/zh/integrations/librechat/)：OpenAI
+- [LobeHub](/zh/integrations/lobehub/)：OpenAI · Anthropic · Gemini
+- [Cherry Studio](/zh/integrations/cherry-studio/)：OpenAI · Anthropic · Gemini
+- [AnythingLLM](/zh/integrations/anythingllm/)：OpenAI
+- [Jan](/zh/integrations/jan/)：OpenAI
+- [Chatbox](/zh/integrations/chatbox/)：OpenAI
 
 ## 框架与 SDK {#frameworks}
 
-- [Vercel AI SDK](/docs/zh/integrations/vercel-ai-sdk/)：OpenAI · Anthropic · Gemini
-- [LangChain](/docs/zh/integrations/langchain/)：OpenAI · Anthropic · Gemini
-- [OpenAI Agents SDK](/docs/zh/integrations/openai-agents-sdk/)：OpenAI
-- [LangGraph](/docs/zh/integrations/langgraph/)：OpenAI · Anthropic · Gemini
-- [LlamaIndex](/docs/zh/integrations/llamaindex/)：OpenAI · Anthropic
-- [Claude Agent SDK](/docs/zh/integrations/claude-agent-sdk/)：Anthropic
-- [Google Agent Development Kit](/docs/zh/integrations/google-agent-development-kit/)：OpenAI
-- [Pydantic AI](/docs/zh/integrations/pydantic-ai/)：OpenAI · Anthropic
-- [CrewAI](/docs/zh/integrations/crewai/)：OpenAI · Anthropic
-- [Mastra](/docs/zh/integrations/mastra/)：OpenAI · Anthropic
-- [Microsoft Agent Framework](/docs/zh/integrations/microsoft-agent-framework/)：OpenAI
-- [AutoGen](/docs/zh/integrations/autogen/)：OpenAI · Anthropic
-- [Semantic Kernel](/docs/zh/integrations/semantic-kernel/)：OpenAI
-- [Agno](/docs/zh/integrations/agno/)：OpenAI
-- [Letta](/docs/zh/integrations/letta/)：OpenAI
-- [Strands Agents](/docs/zh/integrations/strands-agents/)：OpenAI · Anthropic
-- [Haystack](/docs/zh/integrations/haystack/)：OpenAI
-- [DSPy](/docs/zh/integrations/dspy/)：OpenAI
-- [smolagents](/docs/zh/integrations/smolagents/)：OpenAI
-- [CopilotKit](/docs/zh/integrations/copilotkit/)：OpenAI
-- [MetaGPT](/docs/zh/integrations/metagpt/)：OpenAI · Anthropic
-- [LiveKit Agents](/docs/zh/integrations/livekit-agents/)：OpenAI
+- [Vercel AI SDK](/zh/integrations/vercel-ai-sdk/)：OpenAI · Anthropic · Gemini
+- [LangChain](/zh/integrations/langchain/)：OpenAI · Anthropic · Gemini
+- [OpenAI Agents SDK](/zh/integrations/openai-agents-sdk/)：OpenAI
+- [LangGraph](/zh/integrations/langgraph/)：OpenAI · Anthropic · Gemini
+- [LlamaIndex](/zh/integrations/llamaindex/)：OpenAI · Anthropic
+- [Claude Agent SDK](/zh/integrations/claude-agent-sdk/)：Anthropic
+- [Google Agent Development Kit](/zh/integrations/google-agent-development-kit/)：OpenAI
+- [Pydantic AI](/zh/integrations/pydantic-ai/)：OpenAI · Anthropic
+- [CrewAI](/zh/integrations/crewai/)：OpenAI · Anthropic
+- [Mastra](/zh/integrations/mastra/)：OpenAI · Anthropic
+- [Microsoft Agent Framework](/zh/integrations/microsoft-agent-framework/)：OpenAI
+- [AutoGen](/zh/integrations/autogen/)：OpenAI · Anthropic
+- [Semantic Kernel](/zh/integrations/semantic-kernel/)：OpenAI
+- [Agno](/zh/integrations/agno/)：OpenAI
+- [Letta](/zh/integrations/letta/)：OpenAI
+- [Strands Agents](/zh/integrations/strands-agents/)：OpenAI · Anthropic
+- [Haystack](/zh/integrations/haystack/)：OpenAI
+- [DSPy](/zh/integrations/dspy/)：OpenAI
+- [smolagents](/zh/integrations/smolagents/)：OpenAI
+- [CopilotKit](/zh/integrations/copilotkit/)：OpenAI
+- [MetaGPT](/zh/integrations/metagpt/)：OpenAI · Anthropic
+- [LiveKit Agents](/zh/integrations/livekit-agents/)：OpenAI
 
 ## 自动化 {#automation}
 
-- [n8n](/docs/zh/integrations/n8n/)：OpenAI · Anthropic · Gemini
-- [Dify](/docs/zh/integrations/dify/)：OpenAI · Anthropic · Gemini
-- [LiteLLM proxy](/docs/zh/integrations/litellm/)：OpenAI · Anthropic
-- [Flowise](/docs/zh/integrations/flowise/)：OpenAI
-- [Langflow](/docs/zh/integrations/langflow/)：OpenAI · Anthropic
-- [Browser Use](/docs/zh/integrations/browser-use/)：OpenAI
+- [n8n](/zh/integrations/n8n/)：OpenAI · Anthropic · Gemini
+- [Dify](/zh/integrations/dify/)：OpenAI · Anthropic · Gemini
+- [LiteLLM proxy](/zh/integrations/litellm/)：OpenAI · Anthropic
+- [Flowise](/zh/integrations/flowise/)：OpenAI
+- [Langflow](/zh/integrations/langflow/)：OpenAI · Anthropic
+- [Browser Use](/zh/integrations/browser-use/)：OpenAI
 
 ## 评测与追踪 {#evals}
 
-- [Langfuse](/docs/zh/integrations/langfuse/)：OpenAI
-- [LangSmith](/docs/zh/integrations/langsmith/)：OpenAI
-- [Promptfoo](/docs/zh/integrations/promptfoo/)：OpenAI · Anthropic · Gemini
-- [Braintrust](/docs/zh/integrations/braintrust/)：OpenAI
-- [Arize Phoenix](/docs/zh/integrations/arize-phoenix/)：OpenAI · Anthropic
-- [Weave](/docs/zh/integrations/weave/)：OpenAI
-- [MLflow](/docs/zh/integrations/mlflow/)：OpenAI
-- [Inspect AI](/docs/zh/integrations/inspect-ai/)：OpenAI · Anthropic · Gemini
-- [DeepEval](/docs/zh/integrations/deepeval/)：OpenAI
-- [Ragas](/docs/zh/integrations/ragas/)：OpenAI
-- [EleutherAI LM Evaluation Harness](/docs/zh/integrations/eleutherai-lm-evaluation-harness/)：OpenAI
-- [Harbor](/docs/zh/integrations/harbor/)：OpenAI · Anthropic · Gemini
+- [Langfuse](/zh/integrations/langfuse/)：OpenAI
+- [LangSmith](/zh/integrations/langsmith/)：OpenAI
+- [Promptfoo](/zh/integrations/promptfoo/)：OpenAI · Anthropic · Gemini
+- [Braintrust](/zh/integrations/braintrust/)：OpenAI
+- [Arize Phoenix](/zh/integrations/arize-phoenix/)：OpenAI · Anthropic
+- [Weave](/zh/integrations/weave/)：OpenAI
+- [MLflow](/zh/integrations/mlflow/)：OpenAI
+- [Inspect AI](/zh/integrations/inspect-ai/)：OpenAI · Anthropic · Gemini
+- [DeepEval](/zh/integrations/deepeval/)：OpenAI
+- [Ragas](/zh/integrations/ragas/)：OpenAI
+- [EleutherAI LM Evaluation Harness](/zh/integrations/eleutherai-lm-evaluation-harness/)：OpenAI
+- [Harbor](/zh/integrations/harbor/)：OpenAI · Anthropic · Gemini
 
 没找到你的工具？只要它有填 Base URL 和密钥的地方，把上面表格里的值填进去就行。

@@ -13,8 +13,8 @@ Point it at ExoticRouter with a base URL and a key: here are the values, and whe
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -50,7 +50,7 @@ endpoints:
 With fetch on, LibreChat loads the full model list from the gateway. Edits to the file only take effect after a restart.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=librechat) in the dashboard writes this for LibreChat with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=librechat) in the dashboard writes this for LibreChat with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -61,9 +61,9 @@ The setting is described in [LibreChat's own documentation](https://www.librecha
 
 ## More chat apps {#more}
 
-- [Open WebUI](/docs/integrations/open-webui/): Self-hosted chat interface for connecting model backends.
-- [SillyTavern](/docs/integrations/sillytavern/)
-- [LobeHub](/docs/integrations/lobehub/): Workspace for building and collaborating with AI agents.
-- [Cherry Studio](/docs/integrations/cherry-studio/): Desktop client for chatting with multiple AI providers.
-- [AnythingLLM](/docs/integrations/anythingllm/)
-- [Jan](/docs/integrations/jan/)
+- [Open WebUI](/integrations/open-webui/): Self-hosted chat interface for connecting model backends.
+- [SillyTavern](/integrations/sillytavern/)
+- [LobeHub](/integrations/lobehub/): Workspace for building and collaborating with AI agents.
+- [Cherry Studio](/integrations/cherry-studio/): Desktop client for chatting with multiple AI providers.
+- [AnythingLLM](/integrations/anythingllm/)
+- [Jan](/integrations/jan/)

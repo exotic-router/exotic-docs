@@ -67,7 +67,7 @@ console.log(response.text);
 
 这个 API 提供的是 Gemini 模型。按 Google API 的习惯，只写模型名即可：`gemini-4-neon`。返回里的 `modelVersion` 是模型的完整 ID `google/gemini-4-neon`。
 
-其他模型（Claude、GPT、DeepSeek 等）请使用 [OpenAI SDK](/docs/zh/openai-sdk/)：所有文本模型都支持 Chat Completions，包括 Gemini 模型。
+其他模型（Claude、GPT、DeepSeek 等）请使用 [OpenAI SDK](/zh/openai-sdk/)：所有文本模型都支持 Chat Completions，包括 Gemini 模型。
 
 ## 可以使用的调用 {#calls}
 
@@ -77,7 +77,7 @@ console.log(response.text);
 | `models.generate_content_stream` / `models.generateContentStream` | 是 |
 | `models.count_tokens` / `models.countTokens` | 是，由网关估算，免费 |
 | `models.embed_content` | 否 |
-| `models.list` | 否；请读取网关自己的[模型列表](/docs/zh/models/#list) |
+| `models.list` | 否；请读取网关自己的[模型列表](/zh/models/#list) |
 | `文件、缓存、微调、实时会话` | 否 |
 
 请求体会按 SDK 构造的样子原样传给模型：系统指令、工具、思考和生成配置。
@@ -104,7 +104,7 @@ for await (const chunk of stream) {
 
 ## 读取环境变量的工具 {#env}
 
-Gemini CLI 以及其他基于 Google SDK 的工具会从环境变量里读取地址和密钥。完整的设置方法见 [Gemini CLI](/docs/zh/integrations/gemini-cli/)。
+Gemini CLI 以及其他基于 Google SDK 的工具会从环境变量里读取地址和密钥。完整的设置方法见 [Gemini CLI](/zh/integrations/gemini-cli/)。
 
 ```sh title="Shell"
 export GOOGLE_GEMINI_BASE_URL="https://api.exoticrouter.com"
@@ -118,5 +118,5 @@ $env:GEMINI_API_KEY = "sk-er-..."
 
 ## 接下来 {#next}
 
-- [Gemini](/docs/zh/gemini/)：这个 SDK 调用的接口。
-- [错误](/docs/zh/errors/)：这个 API 上的错误格式。
+- [Gemini](/zh/gemini/)：这个 SDK 调用的接口。
+- [错误](/zh/errors/)：这个 API 上的错误格式。

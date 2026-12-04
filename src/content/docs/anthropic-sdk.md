@@ -75,7 +75,7 @@ $env:ANTHROPIC_API_KEY = "sk-er-..."
 
 Every text model answers this API. Name a Claude model by its full id, `anthropic/claude-sonnet-5-5`, or by the name Anthropic's own API uses, `claude-sonnet-5-5`: both reach the same model, and the answer names it by its full id.
 
-Any other model, `openai/gpt-6.2-astra` or a Gemini or DeepSeek model, answers here too: the gateway translates the request to Chat Completions and the answer back, so the SDK reads it as it reads Claude's. For the options of a model's own format, the [OpenAI SDK](/docs/openai-sdk/) reaches every text model through Chat Completions.
+Any other model, `openai/gpt-6.2-astra` or a Gemini or DeepSeek model, answers here too: the gateway translates the request to Chat Completions and the answer back, so the SDK reads it as it reads Claude's. For the options of a model's own format, the [OpenAI SDK](/openai-sdk/) reaches every text model through Chat Completions.
 
 ## What you can call {#calls}
 
@@ -114,10 +114,10 @@ await stream.finalMessage();
 ```
 
 :::note
-The `usage` in an answer is the model's own report. What a request is billed on is the gateway's own count of the input, which can differ. See [Billing](/docs/billing/#input).
+The `usage` in an answer is the model's own report. What a request is billed on is the gateway's own count of the input, which can differ. See [Billing](/billing/#input).
 :::
 
 ## Where next {#next}
 
-- [Messages](/docs/messages/): The endpoint this SDK calls.
-- [Claude Code](/docs/integrations/claude-code/): Set up the agent built on this API.
+- [Messages](/messages/): The endpoint this SDK calls.
+- [Claude Code](/integrations/claude-code/): Set up the agent built on this API.

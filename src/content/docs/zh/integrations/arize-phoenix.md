@@ -14,8 +14,8 @@ head:
 | --- | --- |
 | Base URL（OpenAI 兼容 API） | `https://api.exoticrouter.com/v1` |
 | Base URL（Anthropic API） | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -38,9 +38,9 @@ Playground 的模型配置：Base URL（或者服务端环境变量 OPENAI_BASE_
 
 ## 更多评测与追踪 {#more}
 
-- [Langfuse](/docs/zh/integrations/langfuse/)：为模型应用记录提示词、追踪和评测。
-- [LangSmith](/docs/zh/integrations/langsmith/)：追踪智能体的运行，评测模型应用的输出。
-- [Promptfoo](/docs/zh/integrations/promptfoo/)：用可重复的评测比较提示词和模型。
-- [Braintrust](/docs/zh/integrations/braintrust/)：为 AI 应用运行实验、评测和线上追踪。
-- [Weave](/docs/zh/integrations/weave/)：记录并评测模型应用的调用和输出。
-- [MLflow](/docs/zh/integrations/mlflow/)：管理模型实验、生成式 AI 的追踪和评测。
+- [Langfuse](/zh/integrations/langfuse/)：为模型应用记录提示词、追踪和评测。
+- [LangSmith](/zh/integrations/langsmith/)：追踪智能体的运行，评测模型应用的输出。
+- [Promptfoo](/zh/integrations/promptfoo/)：用可重复的评测比较提示词和模型。
+- [Braintrust](/zh/integrations/braintrust/)：为 AI 应用运行实验、评测和线上追踪。
+- [Weave](/zh/integrations/weave/)：记录并评测模型应用的调用和输出。
+- [MLflow](/zh/integrations/mlflow/)：管理模型实验、生成式 AI 的追踪和评测。

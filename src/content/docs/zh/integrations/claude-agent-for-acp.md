@@ -13,8 +13,8 @@ head:
 | 设置 | 值 |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 ## 在 Claude Agent for ACP 里填在哪里 {#where}
 
@@ -32,9 +32,9 @@ Claude Agent for ACP 使用 Anthropic 自己的 API。Claude 模型原生支持�
 
 ## 更多编程智能体 {#more}
 
-- [Claude Code](/docs/zh/integrations/claude-code/)：在终端、IDE 或网页里处理代码库。
-- [Codex](/docs/zh/integrations/openai-codex/)：通过编程智能体完成软件工程任务。
-- [OpenCode](/docs/zh/integrations/opencode/)：开源编程智能体，可配置模型供应商。
-- [Kilo Code](/docs/zh/integrations/kilo/)：开源编程智能体，用来修改和处理代码仓库。
-- [Qwen Code](/docs/zh/integrations/qwen-code/)：在终端里运行 Qwen 编程智能体。
-- [Gemini CLI](/docs/zh/integrations/gemini-cli/)：把 Google 的 Gemini 智能体带进终端。
+- [Claude Code](/zh/integrations/claude-code/)：在终端、IDE 或网页里处理代码库。
+- [Codex](/zh/integrations/openai-codex/)：通过编程智能体完成软件工程任务。
+- [OpenCode](/zh/integrations/opencode/)：开源编程智能体，可配置模型供应商。
+- [Kilo Code](/zh/integrations/kilo/)：开源编程智能体，用来修改和处理代码仓库。
+- [Qwen Code](/zh/integrations/qwen-code/)：在终端里运行 Qwen 编程智能体。
+- [Gemini CLI](/zh/integrations/gemini-cli/)：把 Google 的 Gemini 智能体带进终端。

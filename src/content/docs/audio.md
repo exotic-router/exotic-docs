@@ -44,7 +44,7 @@ const speech = await client.audio.speech.create({
 fs.writeFileSync("speech.mp3", Buffer.from(await speech.arrayBuffer()));
 ```
 
-- `model` has to be a speech model: one whose `formats` in the [list of models](/docs/models/#list) has `speech`.
+- `model` has to be a speech model: one whose `formats` in the [list of models](/models/#list) has `speech`.
 - The answer is the audio itself, sent as it is made, with its own content type (`audio/mpeg` for MP3). The rest of the body, `voice` and the output format for instance, goes to the model.
 
 ## Speech to text {#transcriptions}
@@ -96,9 +96,9 @@ A transcription is answered whole: `stream=true` in the form is not supported. T
 - Transcription is priced on the tokens the model reports where it reports them, and otherwise on the length of the recording, by the second.
 - A model's `per_request`, if it has one, is added once to each request.
 
-[Billing](/docs/billing/) has the whole of it.
+[Billing](/billing/) has the whole of it.
 
 ## Where next {#next}
 
-- [Embeddings](/docs/embeddings/): Text to vectors.
-- [OpenAI SDK](/docs/openai-sdk/): The client these samples use.
+- [Embeddings](/embeddings/): Text to vectors.
+- [OpenAI SDK](/openai-sdk/): The client these samples use.

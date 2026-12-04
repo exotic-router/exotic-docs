@@ -13,8 +13,8 @@ head:
 | 设置 | 值 |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -32,7 +32,7 @@ head:
 AnythingLLM 不会从网关读取上下文窗口和输出上限，需要你自己填。如果聊天能用但流式输出不行，在 Generic OpenAI 供应商的其他配置里关掉流式输出。
 
 :::note
-已经登录？控制台里的[接入](/zh/dashboard/setup/?tool=anythingllm)页面会为 AnythingLLM 生成这份配置，自动填好你的密钥和当前可用的模型。
+已经登录？控制台里的[接入](https://exoticrouter.com/zh/dashboard/setup/?tool=anythingllm)页面会为 AnythingLLM 生成这份配置，自动填好你的密钥和当前可用的模型。
 :::
 
 ## 它能用哪些模型 {#models}
@@ -43,9 +43,9 @@ AnythingLLM 使用 OpenAI API，模型库里的每个文本模型都支持：Cla
 
 ## 更多聊天应用 {#more}
 
-- [Open WebUI](/docs/zh/integrations/open-webui/)：自托管的聊天界面，可以接入各种模型后端。
-- [SillyTavern](/docs/zh/integrations/sillytavern/)
-- [LibreChat](/docs/zh/integrations/librechat/)
-- [LobeHub](/docs/zh/integrations/lobehub/)：构建 AI 智能体并与之协作的工作空间。
-- [Cherry Studio](/docs/zh/integrations/cherry-studio/)：桌面客户端，可以和多家 AI 供应商的模型聊天。
-- [Jan](/docs/zh/integrations/jan/)
+- [Open WebUI](/zh/integrations/open-webui/)：自托管的聊天界面，可以接入各种模型后端。
+- [SillyTavern](/zh/integrations/sillytavern/)
+- [LibreChat](/zh/integrations/librechat/)
+- [LobeHub](/zh/integrations/lobehub/)：构建 AI 智能体并与之协作的工作空间。
+- [Cherry Studio](/zh/integrations/cherry-studio/)：桌面客户端，可以和多家 AI 供应商的模型聊天。
+- [Jan](/zh/integrations/jan/)

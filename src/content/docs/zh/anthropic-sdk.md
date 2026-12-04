@@ -75,7 +75,7 @@ $env:ANTHROPIC_API_KEY = "sk-er-..."
 
 所有文本模型都支持这个 API。Claude 模型可以用完整 ID `anthropic/claude-sonnet-5-5`，也可以用 Anthropic 自己的 API 里的名称 `claude-sonnet-5-5`：两者指向同一个模型，返回里会使用完整 ID。
 
-其他模型（`openai/gpt-6.2-astra`、Gemini 或 DeepSeek 模型等）也能在这里调用：网关把请求转换成 Chat Completions，再把回答转换回来，SDK 读起来和读 Claude 的回答一样。如果要用某个模型自己格式里的选项，可以用 [OpenAI SDK](/docs/zh/openai-sdk/) 通过 Chat Completions 调用所有文本模型。
+其他模型（`openai/gpt-6.2-astra`、Gemini 或 DeepSeek 模型等）也能在这里调用：网关把请求转换成 Chat Completions，再把回答转换回来，SDK 读起来和读 Claude 的回答一样。如果要用某个模型自己格式里的选项，可以用 [OpenAI SDK](/zh/openai-sdk/) 通过 Chat Completions 调用所有文本模型。
 
 ## 可以使用的调用 {#calls}
 
@@ -114,10 +114,10 @@ await stream.finalMessage();
 ```
 
 :::note
-返回里的 `usage` 是模型自己的统计。计费用的是网关自己对输入的计数，两者可能不同。见[计费](/docs/zh/billing/#input)。
+返回里的 `usage` 是模型自己的统计。计费用的是网关自己对输入的计数，两者可能不同。见[计费](/zh/billing/#input)。
 :::
 
 ## 接下来 {#next}
 
-- [Messages](/docs/zh/messages/)：这个 SDK 调用的接口。
-- [Claude Code](/docs/zh/integrations/claude-code/)：设置基于这个 API 的编程智能体。
+- [Messages](/zh/messages/)：这个 SDK 调用的接口。
+- [Claude Code](/zh/integrations/claude-code/)：设置基于这个 API 的编程智能体。

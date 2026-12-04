@@ -14,8 +14,8 @@ AI 开发环境，用来规划和编写软件。用一个 Base URL 和一个密�
 | --- | --- |
 | Base URL（OpenAI 兼容 API） | `https://api.exoticrouter.com/v1` |
 | Base URL（Anthropic API） | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -38,8 +38,8 @@ Settings > Models > Add Model > Custom Model: API Format, Custom Request URL, Mo
 
 ## 更多编辑器 {#more}
 
-- [Cline](/docs/zh/integrations/cline/)：通过智能体读写项目文件、运行开发工具。
-- [Continue](/docs/zh/integrations/continue/)：在代码仓库上运行可配置的 AI 检查和编程工作流。
-- [Zed](/docs/zh/integrations/zed/)：把编程智能体和编辑功能集成在一个协作编辑器里。
-- [VS Code](/docs/zh/integrations/vs-code/)
-- [JetBrains AI Assistant](/docs/zh/integrations/jetbrains-ai-assistant/)：为 JetBrains IDE 加上代码建议和 AI 聊天。
+- [Cline](/zh/integrations/cline/)：通过智能体读写项目文件、运行开发工具。
+- [Continue](/zh/integrations/continue/)：在代码仓库上运行可配置的 AI 检查和编程工作流。
+- [Zed](/zh/integrations/zed/)：把编程智能体和编辑功能集成在一个协作编辑器里。
+- [VS Code](/zh/integrations/vs-code/)
+- [JetBrains AI Assistant](/zh/integrations/jetbrains-ai-assistant/)：为 JetBrains IDE 加上代码建议和 AI 聊天。

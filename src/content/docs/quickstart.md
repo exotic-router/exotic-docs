@@ -10,8 +10,8 @@ An account, a key and one request. The gateway speaks the APIs your SDK already 
 
 ## Get a key {#key}
 
-1. [Create an account](/signup/). Credit is prepaid and there is no subscription: add some on the [Billing](/dashboard/billing/) page.
-2. Create a key on the [API keys](/dashboard/keys/) page.
+1. [Create an account](https://exoticrouter.com/signup/). Credit is prepaid and there is no subscription: add some on the [Billing](https://exoticrouter.com/dashboard/billing/) page.
+2. Create a key on the [API keys](https://exoticrouter.com/dashboard/keys/) page.
 3. Keep the key out of your code. The samples on these pages read it from the environment, as `EXOTIC_API_KEY`.
 
 ```sh title="Shell"
@@ -67,7 +67,7 @@ const reply = await client.chat.completions.create({
 console.log(reply.choices[0].message.content);
 ```
 
-A model is named by its id, `lab/model`. Swap `anthropic/claude-sonnet-5-5` for `openai/gpt-6.2-astra`, `google/gemini-4-neon` or any other id from the [models page](/models/) and the same request goes to that model.
+A model is named by its id, `lab/model`. Swap `anthropic/claude-sonnet-5-5` for `openai/gpt-6.2-astra`, `google/gemini-4-neon` or any other id from the [models page](https://exoticrouter.com/models/) and the same request goes to that model.
 
 ## Stream the answer {#stream}
 
@@ -112,17 +112,17 @@ The gateway also speaks Anthropic's and Google's own APIs, so their SDKs work to
 
 | SDK | Base URL | Models |
 | --- | --- | --- |
-| [OpenAI](/docs/openai-sdk/) | `https://api.exoticrouter.com/v1` | Every model |
-| [Anthropic](/docs/anthropic-sdk/) | `https://api.exoticrouter.com` | The Claude models |
-| [Gemini](/docs/gemini-sdk/) | `https://api.exoticrouter.com` | The Gemini models |
+| [OpenAI](/openai-sdk/) | `https://api.exoticrouter.com/v1` | Every model |
+| [Anthropic](/anthropic-sdk/) | `https://api.exoticrouter.com` | The Claude models |
+| [Gemini](/gemini-sdk/) | `https://api.exoticrouter.com` | The Gemini models |
 
 :::note
-Working in a coding agent or an editor? [Integrations](/docs/integrations/) has the setting for each tool.
+Working in a coding agent or an editor? [Integrations](/integrations/) has the setting for each tool.
 :::
 
 ## Where next {#next}
 
-- [Models and ids](/docs/models/): How a model is named, and how to list what is live.
-- [Chat Completions](/docs/chat-completions/): Tools, images, streaming and the rest of the format.
-- [Billing and balance](/docs/billing/): How a request is priced, and reading the balance.
-- [Errors](/docs/errors/): What each status means and what to do about it.
+- [Models and ids](/models/): How a model is named, and how to list what is live.
+- [Chat Completions](/chat-completions/): Tools, images, streaming and the rest of the format.
+- [Billing and balance](/billing/): How a request is priced, and reading the balance.
+- [Errors](/errors/): What each status means and what to do about it.

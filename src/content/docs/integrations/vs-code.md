@@ -13,8 +13,8 @@ Point it at ExoticRouter with a base URL and a key: here are the values, and whe
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -58,7 +58,7 @@ An example with a handful of models and a stand-in for the key. Put your own key
 In VS Code run `Chat: Open Language Models (JSON)` from the Command Palette and add this entry to the list in the file it opens (the path shown is where that file usually is). Then pick a model in the chat's model picker. Your own key works in chat, not in inline completions.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=vs-code) in the dashboard writes this for VS Code with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=vs-code) in the dashboard writes this for VS Code with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -69,8 +69,8 @@ The setting is described in [VS Code's own documentation](https://code.visualstu
 
 ## More editors {#more}
 
-- [Cline](/docs/integrations/cline/): Reads and edits project files and runs developer tools through an agent.
-- [Continue](/docs/integrations/continue/): Runs configurable AI checks and coding workflows on repositories.
-- [Zed](/docs/integrations/zed/): Integrates coding agents and editing into a collaborative editor.
-- [JetBrains AI Assistant](/docs/integrations/jetbrains-ai-assistant/): Adds code suggestions and AI chat to JetBrains IDEs.
-- [TRAE](/docs/integrations/trae/): AI development environment for planning and editing software.
+- [Cline](/integrations/cline/): Reads and edits project files and runs developer tools through an agent.
+- [Continue](/integrations/continue/): Runs configurable AI checks and coding workflows on repositories.
+- [Zed](/integrations/zed/): Integrates coding agents and editing into a collaborative editor.
+- [JetBrains AI Assistant](/integrations/jetbrains-ai-assistant/): Adds code suggestions and AI chat to JetBrains IDEs.
+- [TRAE](/integrations/trae/): AI development environment for planning and editing software.

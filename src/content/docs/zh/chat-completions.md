@@ -50,13 +50,13 @@ const reply = await client.chat.completions.create({
 console.log(reply.choices[0].message.content);
 ```
 
-本页的 Python 和 TypeScript 示例使用 OpenAI SDK，Base URL 设为 `https://api.exoticrouter.com/v1`。设置方法见 [OpenAI SDK](/docs/zh/openai-sdk/)。
+本页的 Python 和 TypeScript 示例使用 OpenAI SDK，Base URL 设为 `https://api.exoticrouter.com/v1`。设置方法见 [OpenAI SDK](/zh/openai-sdk/)。
 
 ## 网关读取的字段 {#fields}
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
-| `model` | `string` **必填** | [模型 ID](/docs/zh/models/)。任意文本模型。 |
+| `model` | `string` **必填** | [模型 ID](/zh/models/)。任意文本模型。 |
 | `messages` | `array` **必填** | 对话内容，至少一条消息。每条消息的 `role` 为 `system`、`developer`、`user`、`assistant` 或 `tool`，`content` 可以是文本，也可以是内容块列表。 |
 | `max_tokens` | `integer` | 回答的最大长度，以 token 计。`max_completion_tokens` 的作用相同，两者同时发送时以它为准。超过模型 `max_output_tokens` 的值会被调低到该上限。 |
 | `temperature, top_p` | `number` | 原样传给模型。 |
@@ -71,7 +71,7 @@ console.log(reply.choices[0].message.content);
 这个列表之外的字段会被忽略，而不是报错：`seed`、`frequency_penalty`、`presence_penalty`、`logit_bias`、`logprobs`、`user`、`metadata` 等字段不会传给模型。`n` 只能是 1。
 :::
 
-模型是否支持 `tools`、`response_format` 或 `reasoning_effort`，取决于模型本身。可以参考[模型列表](/docs/zh/models/#list)里的 `capabilities`。
+模型是否支持 `tools`、`response_format` 或 `reasoning_effort`，取决于模型本身。可以参考[模型列表](/zh/models/#list)里的 `capabilities`。
 
 ## 返回内容 {#answer}
 
@@ -103,7 +103,7 @@ console.log(reply.choices[0].message.content);
 - `model` 是模型的完整 ID，与发送时的写法无关。`id` 和 `created` 由网关生成。
 - `finish_reason` 的取值为 `stop`、`length`、`tool_calls` 或 `content_filter`。
 - 当回答只有工具调用时，`message.content` 为 `null`。模型输出的推理内容（如果有）在 `message.reasoning_content` 里。
-- `usage.prompt_tokens` 是网关自己对提示词的计数，也是[计费](/docs/zh/billing/)依据的数字。如果有推理 token，会出现在 `usage.completion_tokens_details.reasoning_tokens` 里。
+- `usage.prompt_tokens` 是网关自己对提示词的计数，也是[计费](/zh/billing/)依据的数字。如果有推理 token，会出现在 `usage.completion_tokens_details.reasoning_tokens` 里。
 - `logprobs` 始终为 `null`，没有 `system_fingerprint` 字段。
 
 ## 流式输出 {#streaming}
@@ -251,9 +251,9 @@ console.log(final.choices[0].message.content);
 | `n` other than 1 is not supported. | `n` 大于等于 2 |
 | `max_tokens` must be a positive integer. | 为零、负数或不是数字 |
 
-[错误](/docs/zh/errors/)页面列出了所有状态码，包括模型暂时不可用或余额用完时的返回。
+[错误](/zh/errors/)页面列出了所有状态码，包括模型暂时不可用或余额用完时的返回。
 
 ## 接下来 {#next}
 
-- [Messages](/docs/zh/messages/)：Anthropic 自己的格式，适用于 Claude 模型。
-- [Responses](/docs/zh/responses/)：OpenAI 的 Responses 格式，适用于 OpenAI 模型。
+- [Messages](/zh/messages/)：Anthropic 自己的格式，适用于 Claude 模型。
+- [Responses](/zh/responses/)：OpenAI 的 Responses 格式，适用于 OpenAI 模型。

@@ -101,5 +101,5 @@ async function ask(body: unknown, tries = 5): Promise<Response> {
 
 ## 接下来 {#next}
 
-- [错误](/docs/zh/errors/)：每个状态码的含义，以及怎么处理。
-- [计费与余额](/docs/zh/billing/)：请求如何计价。
+- [错误](/zh/errors/)：每个状态码的含义，以及怎么处理。
+- [计费与余额](/zh/billing/)：请求如何计价。

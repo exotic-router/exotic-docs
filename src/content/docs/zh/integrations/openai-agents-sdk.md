@@ -13,8 +13,8 @@ head:
 | 设置 | 值 |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -52,7 +52,7 @@ asyncio.run(main())
 先安装 openai-agents。这里关掉了 tracing，因为它会把数据发到 OpenAI 的服务器。
 
 :::note
-已经登录？控制台里的[接入](/zh/dashboard/setup/?tool=openai-agents-sdk)页面会为 OpenAI Agents SDK 生成这份配置，自动填好你的密钥和当前可用的模型。
+已经登录？控制台里的[接入](https://exoticrouter.com/zh/dashboard/setup/?tool=openai-agents-sdk)页面会为 OpenAI Agents SDK 生成这份配置，自动填好你的密钥和当前可用的模型。
 :::
 
 ## 它能用哪些模型 {#models}
@@ -63,9 +63,9 @@ OpenAI Agents SDK 使用 OpenAI API，模型库里的每个文本模型都支持
 
 ## 更多框架与 SDK {#more}
 
-- [Vercel AI SDK](/docs/zh/integrations/vercel-ai-sdk/)：连接模型供应商、工具、结构化输出和流式界面。
-- [LangChain](/docs/zh/integrations/langchain/)：提供模型集成和抽象，用来构建智能体。
-- [LangGraph](/docs/zh/integrations/langgraph/)：把有状态的智能体工作流编排成图。
-- [LlamaIndex](/docs/zh/integrations/llamaindex/)：基于外部数据构建智能体和检索应用。
-- [Claude Agent SDK](/docs/zh/integrations/claude-agent-sdk/)：围绕 Claude 会用工具的智能体循环构建应用。
-- [Google Agent Development Kit](/docs/zh/integrations/google-agent-development-kit/)：用 Google 的开发工具包构建、评测和部署智能体。
+- [Vercel AI SDK](/zh/integrations/vercel-ai-sdk/)：连接模型供应商、工具、结构化输出和流式界面。
+- [LangChain](/zh/integrations/langchain/)：提供模型集成和抽象，用来构建智能体。
+- [LangGraph](/zh/integrations/langgraph/)：把有状态的智能体工作流编排成图。
+- [LlamaIndex](/zh/integrations/llamaindex/)：基于外部数据构建智能体和检索应用。
+- [Claude Agent SDK](/zh/integrations/claude-agent-sdk/)：围绕 Claude 会用工具的智能体循环构建应用。
+- [Google Agent Development Kit](/zh/integrations/google-agent-development-kit/)：用 Google 的开发工具包构建、评测和部署智能体。

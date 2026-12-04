@@ -10,9 +10,9 @@ head:
 
 ## 预付费额度 {#credit}
 
-在控制台的[账单](/zh/dashboard/billing/)页面充值。账号下的所有密钥共用同一个余额，每个请求在得到回答时从中扣除相应的费用。价格以美元计。
+在控制台的[账单](https://exoticrouter.com/zh/dashboard/billing/)页面充值。账号下的所有密钥共用同一个余额，每个请求在得到回答时从中扣除相应的费用。价格以美元计。
 
-模型的价格在[模型列表](/docs/zh/models/#list)的对应条目里，也在[模型页面](/zh/models/)上。价格会随市场变动，所以请从列表里读取，不要写死在代码里。
+模型的价格在[模型列表](/zh/models/#list)的对应条目里，也在[模型页面](https://exoticrouter.com/zh/models/)上。价格会随市场变动，所以请从列表里读取，不要写死在代码里。
 
 ## 请求的价格 {#price}
 
@@ -33,7 +33,7 @@ input tokens  × input_per_mtok  / 1,000,000
 
 输入 token 由网关统计，对所有模型采用同一种方式，使用 OpenAI 的 `o200k_base` 分词器。提示词里的每个图像、音频或文件块计为 765 个 token。输出 token 采用模型自己的统计。
 
-在 [Chat Completions](/docs/zh/chat-completions/) 接口上，返回的 `usage.prompt_tokens` 就是这个计数，所以返回内容直接显示了计费依据。在 Messages、Responses 和 Gemini 接口上，返回的 `usage` 是模型自己的统计，其中的输入数字可能与计费的数字不同。每个请求的实际费用可以在控制台的[用量](/zh/dashboard/usage/)页面查看。
+在 [Chat Completions](/zh/chat-completions/) 接口上，返回的 `usage.prompt_tokens` 就是这个计数，所以返回内容直接显示了计费依据。在 Messages、Responses 和 Gemini 接口上，返回的 `usage` 是模型自己的统计，其中的输入数字可能与计费的数字不同。每个请求的实际费用可以在控制台的[用量](https://exoticrouter.com/zh/dashboard/usage/)页面查看。
 
 ### 其他类型的模型
 
@@ -103,9 +103,9 @@ console.log(balance.balance_usd);
 
 - 返回的是密钥所属账号的余额：同一账号下的所有密钥看到的数字相同。
 - 它比实际消费滞后大约一秒；如果某个请求的用量超过了预留金额，余额可能为负数。
-- 调用时需要把密钥放在请求头里，并且会计入密钥的[速率限制](/docs/zh/rate-limits/)。
+- 调用时需要把密钥放在请求头里，并且会计入密钥的[速率限制](/zh/rate-limits/)。
 
 ## 接下来 {#next}
 
-- [速率限制](/docs/zh/rate-limits/)：每个密钥每分钟的请求数。
-- [错误](/docs/zh/errors/)：402 是什么样子，以及其他所有状态码。
+- [速率限制](/zh/rate-limits/)：每个密钥每分钟的请求数。
+- [错误](/zh/errors/)：402 是什么样子，以及其他所有状态码。

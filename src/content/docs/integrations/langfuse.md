@@ -13,8 +13,8 @@ Tracks prompts, traces, and evaluations for model applications. Point it at Exot
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -34,9 +34,9 @@ The setting is described in [Langfuse's own documentation](https://langfuse.com/
 
 ## More evals and tracing {#more}
 
-- [LangSmith](/docs/integrations/langsmith/): Traces agent runs and evaluates model application outputs.
-- [Promptfoo](/docs/integrations/promptfoo/): Compares prompts and models using repeatable evaluations.
-- [Braintrust](/docs/integrations/braintrust/): Runs experiments, evaluations, and production traces for AI applications.
-- [Arize Phoenix](/docs/integrations/arize-phoenix/): Traces and evaluates applications built with language models.
-- [Weave](/docs/integrations/weave/): Tracks and evaluates model application calls and outputs.
-- [MLflow](/docs/integrations/mlflow/): Manages model experiments, generative AI traces, and evaluations.
+- [LangSmith](/integrations/langsmith/): Traces agent runs and evaluates model application outputs.
+- [Promptfoo](/integrations/promptfoo/): Compares prompts and models using repeatable evaluations.
+- [Braintrust](/integrations/braintrust/): Runs experiments, evaluations, and production traces for AI applications.
+- [Arize Phoenix](/integrations/arize-phoenix/): Traces and evaluates applications built with language models.
+- [Weave](/integrations/weave/): Tracks and evaluates model application calls and outputs.
+- [MLflow](/integrations/mlflow/): Manages model experiments, generative AI traces, and evaluations.

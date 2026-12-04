@@ -14,8 +14,8 @@ head:
 | --- | --- |
 | Base URL（OpenAI 兼容 API） | `https://api.exoticrouter.com/v1` |
 | Base URL（Anthropic API） | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -52,7 +52,7 @@ head:
 打开 Zed 的设置文件（在命令面板里运行 `zed: open settings file`；macOS 和 Linux 上是 `~/.config/zed/settings.json`，Windows 上是 `%APPDATA%\Zed\settings.json`），把这段内容加到最外层的花括号里，和你的其他设置并列。Zed 从变量 `EXOTICROUTER_API_KEY` 读取密钥，所以把它设为 sk-er-YOUR-KEY，再从这个 shell 启动 Zed；也可以在 Settings、AI、LLM Providers 里粘贴密钥。这一步需要手动完成。然后在 Agent 面板里选模型。
 
 :::note
-已经登录？控制台里的[接入](/zh/dashboard/setup/?tool=zed)页面会为 Zed 生成这份配置，自动填好你的密钥和当前可用的模型。
+已经登录？控制台里的[接入](https://exoticrouter.com/zh/dashboard/setup/?tool=zed)页面会为 Zed 生成这份配置，自动填好你的密钥和当前可用的模型。
 :::
 
 ## 它能用哪些模型 {#models}
@@ -66,8 +66,8 @@ head:
 
 ## 更多编辑器 {#more}
 
-- [Cline](/docs/zh/integrations/cline/)：通过智能体读写项目文件、运行开发工具。
-- [Continue](/docs/zh/integrations/continue/)：在代码仓库上运行可配置的 AI 检查和编程工作流。
-- [VS Code](/docs/zh/integrations/vs-code/)
-- [JetBrains AI Assistant](/docs/zh/integrations/jetbrains-ai-assistant/)：为 JetBrains IDE 加上代码建议和 AI 聊天。
-- [TRAE](/docs/zh/integrations/trae/)：AI 开发环境，用来规划和编写软件。
+- [Cline](/zh/integrations/cline/)：通过智能体读写项目文件、运行开发工具。
+- [Continue](/zh/integrations/continue/)：在代码仓库上运行可配置的 AI 检查和编程工作流。
+- [VS Code](/zh/integrations/vs-code/)
+- [JetBrains AI Assistant](/zh/integrations/jetbrains-ai-assistant/)：为 JetBrains IDE 加上代码建议和 AI 聊天。
+- [TRAE](/zh/integrations/trae/)：AI 开发环境，用来规划和编写软件。

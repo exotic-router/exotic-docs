@@ -10,7 +10,7 @@ A model is named by an id, `lab/model`. Models come and go; the gateway's own li
 
 ## Model ids {#ids}
 
-Every model has one id: the lab, a slash, and the model's name, in lower case. `anthropic/claude-sonnet-5-5`, `openai/gpt-6.2-astra` and `google/gemini-4-neon` are ids. The [models page](/models/) lists them all with today's prices.
+Every model has one id: the lab, a slash, and the model's name, in lower case. `anthropic/claude-sonnet-5-5`, `openai/gpt-6.2-astra` and `google/gemini-4-neon` are ids. The [models page](https://exoticrouter.com/models/) lists them all with today's prices.
 
 A few shorter and older spellings are understood too, because tools often send them:
 
@@ -78,7 +78,7 @@ Each entry is one model:
 | `created` | `integer` | When the catalogue took the model on, in unix seconds. Not the lab's release date. |
 | `context_length` | `integer` | How many tokens the model reads, prompt and answer together. 0 for models that are not text models. |
 | `max_output_tokens` | `integer` | The longest answer the model writes. 0 for models that are not text models. |
-| `pricing` | `object` | `input_per_mtok` and `output_per_mtok` are USD per million tokens; `per_request` is USD per request, or per image for an image model; `currency` is `USD`. [Billing](/docs/billing/) says how they add up. |
+| `pricing` | `object` | `input_per_mtok` and `output_per_mtok` are USD per million tokens; `per_request` is USD per request, or per image for an image model; `currency` is `USD`. [Billing](/billing/) says how they add up. |
 | `capabilities` | `object` | Three booleans, `tools`, `vision` and `reasoning`: whether the model calls tools, reads images, and thinks before it answers. A guide, not a guarantee. |
 | `formats` | `string[]` | The APIs the model answers on. See the next section. |
 
@@ -88,15 +88,15 @@ A model can be called on an endpoint only if its `formats` names that endpoint. 
 
 | In `formats` | Endpoint |
 | --- | --- |
-| `chat` | [`POST /v1/chat/completions`](/docs/chat-completions/) |
-| `messages` | [`POST /v1/messages`](/docs/messages/) |
-| `responses` | [`POST /v1/responses`](/docs/responses/) |
-| `gemini` | [`POST /v1beta/models/{model}:generateContent`](/docs/gemini/) |
-| `embeddings` | [`POST /v1/embeddings`](/docs/embeddings/) |
-| `images` | [`POST /v1/images/generations`](/docs/images/), `/v1/images/edits` |
-| `videos` | [`POST /v1/videos`](/docs/videos/) |
-| `speech` | [`POST /v1/audio/speech`](/docs/audio/) |
-| `transcriptions` | [`POST /v1/audio/transcriptions`](/docs/audio/) |
+| `chat` | [`POST /v1/chat/completions`](/chat-completions/) |
+| `messages` | [`POST /v1/messages`](/messages/) |
+| `responses` | [`POST /v1/responses`](/responses/) |
+| `gemini` | [`POST /v1beta/models/{model}:generateContent`](/gemini/) |
+| `embeddings` | [`POST /v1/embeddings`](/embeddings/) |
+| `images` | [`POST /v1/images/generations`](/images/), `/v1/images/edits` |
+| `videos` | [`POST /v1/videos`](/videos/) |
+| `speech` | [`POST /v1/audio/speech`](/audio/) |
+| `transcriptions` | [`POST /v1/audio/transcriptions`](/audio/) |
 
 As a rule, every text model answers Chat Completions; the Claude models also answer Messages, the OpenAI models Responses, and the Gemini models Google's own format. Image, video and voice models answer only on their own endpoint. The rule has exceptions: the `formats` of the model is what counts.
 
@@ -120,5 +120,5 @@ Tools that fetch a model list from an OpenAI-compatible address read this endpoi
 
 ## Where next {#next}
 
-- [Endpoints](/docs/endpoints/): Every path the gateway serves.
-- [Billing and balance](/docs/billing/): How the prices in the list turn into a charge.
+- [Endpoints](/endpoints/): Every path the gateway serves.
+- [Billing and balance](/billing/): How the prices in the list turn into a charge.

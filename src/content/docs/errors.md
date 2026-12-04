@@ -65,15 +65,15 @@ The message is the same in all three. In the Anthropic and Gemini shapes the typ
 | 400 | `context_length_exceeded` | The prompt does not fit the model's context window | Shorten the input or lower `max_tokens` |
 | 400 | `content_filter` | The model's content filter blocked the request | Change the prompt |
 | 400 | `request_rejected` | The model refused the request as it stands, often a parameter it does not support | Check the parameters against the model |
-| 401 | `missing_api_key` | No key in the request | Send the [key](/docs/authentication/) |
+| 401 | `missing_api_key` | No key in the request | Send the [key](/authentication/) |
 | 401 | `invalid_api_key` | The key is unknown, switched off or deleted | Use a working key |
-| 402 | `insufficient_balance` | The balance does not cover the request | [Add credit](/dashboard/billing/), or lower `max_tokens` |
-| 404 | `model_not_found` | No such model, or the model does not answer on this endpoint | Check the id and its `formats` in the [list](/docs/models/#list) |
+| 402 | `insufficient_balance` | The balance does not cover the request | [Add credit](https://exoticrouter.com/dashboard/billing/), or lower `max_tokens` |
+| 404 | `model_not_found` | No such model, or the model does not answer on this endpoint | Check the id and its `formats` in the [list](/models/#list) |
 | 404 | `not_found` | No such path, or a video id or file link that does not open | Check the address |
 | 405 | `method_not_allowed` | The path exists but not with that method | Use the right method |
-| 409 | `not_ready` | The video is not finished | Ask for its [status](/docs/videos/#status) and wait |
+| 409 | `not_ready` | The video is not finished | Ask for its [status](/videos/#status) and wait |
 | 413 | `request_too_large` | The request is too large for the model | Send less |
-| 429 | `rate_limit_exceeded` | The key is over its [requests per minute](/docs/rate-limits/) | Wait `retry-after` seconds, then retry |
+| 429 | `rate_limit_exceeded` | The key is over its [requests per minute](/rate-limits/) | Wait `retry-after` seconds, then retry |
 | 500 | `internal_error` | A fault on our side | Retry |
 | 503 | `model_unavailable` | The model could not answer just now | Wait `retry-after` seconds, then retry, or use another model |
 | 503 | `service_unavailable` | The gateway is briefly out of reach | Wait `retry-after` seconds, then retry |
@@ -100,7 +100,7 @@ data: {"id":"chatcmpl-8Zr0…","object":"chat.completion.chunk","choices":[{"ind
 data: {"error":{"message":"The model is temporarily unavailable. Please retry shortly.","type":"api_error","param":null,"code":"model_unavailable"}}
 ```
 
-So a stream that ends without its closing mark (`[DONE]`, `message_stop`, `response.completed`) did not finish. The part that was written is [charged](/docs/billing/#charged).
+So a stream that ends without its closing mark (`[DONE]`, `message_stop`, `response.completed`) did not finish. The part that was written is [charged](/billing/#charged).
 
 ## What to retry {#retry}
 
@@ -118,5 +118,5 @@ One answer is not JSON: a request body over 32 MiB is refused with a 413 in plai
 
 ## Where next {#next}
 
-- [Rate limits](/docs/rate-limits/): Requests per minute, per key.
-- [Billing and balance](/docs/billing/): What is and is not charged.
+- [Rate limits](/rate-limits/): Requests per minute, per key.
+- [Billing and balance](/billing/): What is and is not charged.

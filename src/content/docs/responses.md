@@ -38,7 +38,7 @@ const response = await client.responses.create({
 console.log(response.output_text);
 ```
 
-The samples use the OpenAI SDK with its base URL set to `https://api.exoticrouter.com/v1`, as on [OpenAI SDK](/docs/openai-sdk/).
+The samples use the OpenAI SDK with its base URL set to `https://api.exoticrouter.com/v1`, as on [OpenAI SDK](/openai-sdk/).
 
 ## What is passed on {#passed}
 
@@ -48,7 +48,7 @@ The samples use the OpenAI SDK with its base URL set to `https://api.exoticroute
 
 ## The answer {#answer}
 
-The answer is OpenAI's response object. `model` in it is the model's full id. `usage` is the model's own report; the input figure you are [billed](/docs/billing/#input) on is the gateway's own count and can differ from it.
+The answer is OpenAI's response object. `model` in it is the model's full id. `usage` is the model's own report; the input figure you are [billed](/billing/#input) on is the gateway's own count and can differ from it.
 
 ## Streaming {#streaming}
 
@@ -77,17 +77,17 @@ for await (const event of stream) {
 ```
 
 - While the model is silent the gateway sends a comment line, `: keep-alive`, every 15 seconds.
-- If the model fails after the stream has begun, the stream ends with one event named `error`, holding an [error object](/docs/errors/#shapes).
+- If the model fails after the stream has begun, the stream ends with one event named `error`, holding an [error object](/errors/#shapes).
 
 ## Keep the conversation yourself {#state}
 
 Only creating a response is served. A stored response cannot be fetched, cancelled or deleted here, so do not build on `store` or `previous_response_id`: send the conversation so far with each request.
 
 :::note
-Errors on this endpoint are in OpenAI's shape. [Errors](/docs/errors/) lists every status.
+Errors on this endpoint are in OpenAI's shape. [Errors](/errors/) lists every status.
 :::
 
 ## Where next {#next}
 
-- [Codex](/docs/integrations/openai-codex/): The agent that speaks this format.
-- [Chat Completions](/docs/chat-completions/): The format every text model answers.
+- [Codex](/integrations/openai-codex/): The agent that speaks this format.
+- [Chat Completions](/chat-completions/): The format every text model answers.

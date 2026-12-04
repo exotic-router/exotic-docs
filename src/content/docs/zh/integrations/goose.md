@@ -14,8 +14,8 @@ head:
 | --- | --- |
 | Base URL（OpenAI 兼容 API） | `https://api.exoticrouter.com/v1` |
 | Base URL（Anthropic API） | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -74,7 +74,7 @@ Goose 只从环境变量读取密钥，所以要在 shell 配置文件里把 `EX
 | Windows | `Invoke-WebRequest -Uri "https://raw.githubusercontent.com/aaif-goose/goose/main/download_cli.ps1" -OutFile "download_cli.ps1"; .\download_cli.ps1` |
 
 :::note
-已经登录？控制台里的[接入](/zh/dashboard/setup/?tool=goose)页面会为 Goose 生成这份配置，自动填好你的密钥和当前可用的模型。
+已经登录？控制台里的[接入](https://exoticrouter.com/zh/dashboard/setup/?tool=goose)页面会为 Goose 生成这份配置，自动填好你的密钥和当前可用的模型。
 :::
 
 ## 它能用哪些模型 {#models}
@@ -88,9 +88,9 @@ Goose 只从环境变量读取密钥，所以要在 shell 配置文件里把 `EX
 
 ## 更多编程智能体 {#more}
 
-- [Claude Code](/docs/zh/integrations/claude-code/)：在终端、IDE 或网页里处理代码库。
-- [Codex](/docs/zh/integrations/openai-codex/)：通过编程智能体完成软件工程任务。
-- [OpenCode](/docs/zh/integrations/opencode/)：开源编程智能体，可配置模型供应商。
-- [Kilo Code](/docs/zh/integrations/kilo/)：开源编程智能体，用来修改和处理代码仓库。
-- [Qwen Code](/docs/zh/integrations/qwen-code/)：在终端里运行 Qwen 编程智能体。
-- [Gemini CLI](/docs/zh/integrations/gemini-cli/)：把 Google 的 Gemini 智能体带进终端。
+- [Claude Code](/zh/integrations/claude-code/)：在终端、IDE 或网页里处理代码库。
+- [Codex](/zh/integrations/openai-codex/)：通过编程智能体完成软件工程任务。
+- [OpenCode](/zh/integrations/opencode/)：开源编程智能体，可配置模型供应商。
+- [Kilo Code](/zh/integrations/kilo/)：开源编程智能体，用来修改和处理代码仓库。
+- [Qwen Code](/zh/integrations/qwen-code/)：在终端里运行 Qwen 编程智能体。
+- [Gemini CLI](/zh/integrations/gemini-cli/)：把 Google 的 Gemini 智能体带进终端。

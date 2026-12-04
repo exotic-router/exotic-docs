@@ -13,8 +13,8 @@ head:
 | 设置 | 值 |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 ## 在 Claude Agent SDK 里填在哪里 {#where}
 
@@ -32,9 +32,9 @@ Claude Agent SDK 使用 Anthropic 自己的 API。Claude 模型原生支持，�
 
 ## 更多框架与 SDK {#more}
 
-- [Vercel AI SDK](/docs/zh/integrations/vercel-ai-sdk/)：连接模型供应商、工具、结构化输出和流式界面。
-- [LangChain](/docs/zh/integrations/langchain/)：提供模型集成和抽象，用来构建智能体。
-- [OpenAI Agents SDK](/docs/zh/integrations/openai-agents-sdk/)：构建带工具、交接、护栏和追踪的智能体。
-- [LangGraph](/docs/zh/integrations/langgraph/)：把有状态的智能体工作流编排成图。
-- [LlamaIndex](/docs/zh/integrations/llamaindex/)：基于外部数据构建智能体和检索应用。
-- [Google Agent Development Kit](/docs/zh/integrations/google-agent-development-kit/)：用 Google 的开发工具包构建、评测和部署智能体。
+- [Vercel AI SDK](/zh/integrations/vercel-ai-sdk/)：连接模型供应商、工具、结构化输出和流式界面。
+- [LangChain](/zh/integrations/langchain/)：提供模型集成和抽象，用来构建智能体。
+- [OpenAI Agents SDK](/zh/integrations/openai-agents-sdk/)：构建带工具、交接、护栏和追踪的智能体。
+- [LangGraph](/zh/integrations/langgraph/)：把有状态的智能体工作流编排成图。
+- [LlamaIndex](/zh/integrations/llamaindex/)：基于外部数据构建智能体和检索应用。
+- [Google Agent Development Kit](/zh/integrations/google-agent-development-kit/)：用 Google 的开发工具包构建、评测和部署智能体。

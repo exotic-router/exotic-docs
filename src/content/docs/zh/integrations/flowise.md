@@ -13,8 +13,8 @@ head:
 | 设置 | 值 |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -34,8 +34,8 @@ Flowise 使用 OpenAI API，模型库里的每个文本模型都支持：Claude�
 
 ## 更多自动化 {#more}
 
-- [n8n](/docs/zh/integrations/n8n/)：用智能体和模型节点搭建自动化工作流。
-- [Dify](/docs/zh/integrations/dify/)：设计模型应用、检索系统和智能体工作流。
-- [LiteLLM proxy](/docs/zh/integrations/litellm/)：提供代理和 SDK，用来调用多家模型供应商。
-- [Langflow](/docs/zh/integrations/langflow/)：用可视化编辑器组装模型和智能体工作流。
-- [Browser Use](/docs/zh/integrations/browser-use/)：让智能体通过浏览器操作网站。
+- [n8n](/zh/integrations/n8n/)：用智能体和模型节点搭建自动化工作流。
+- [Dify](/zh/integrations/dify/)：设计模型应用、检索系统和智能体工作流。
+- [LiteLLM proxy](/zh/integrations/litellm/)：提供代理和 SDK，用来调用多家模型供应商。
+- [Langflow](/zh/integrations/langflow/)：用可视化编辑器组装模型和智能体工作流。
+- [Browser Use](/zh/integrations/browser-use/)：让智能体通过浏览器操作网站。

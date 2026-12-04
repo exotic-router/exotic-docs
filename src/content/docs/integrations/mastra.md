@@ -14,8 +14,8 @@ TypeScript framework for agents, workflows, and evaluations. Point it at ExoticR
 | --- | --- |
 | Base URL, OpenAI-compatible API | `https://api.exoticrouter.com/v1` |
 | Base URL, Anthropic API | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -38,9 +38,9 @@ The setting is described in [Mastra's own documentation](https://mastra.ai/model
 
 ## More frameworks and sdks {#more}
 
-- [Vercel AI SDK](/docs/integrations/vercel-ai-sdk/): Connects model providers, tools, structured output, and streaming UIs.
-- [LangChain](/docs/integrations/langchain/): Provides model integrations and abstractions for building agents.
-- [OpenAI Agents SDK](/docs/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
-- [LangGraph](/docs/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
-- [LlamaIndex](/docs/integrations/llamaindex/): Builds agents and retrieval applications over external data.
-- [Claude Agent SDK](/docs/integrations/claude-agent-sdk/): Builds applications around Claude's tool-using agent loop.
+- [Vercel AI SDK](/integrations/vercel-ai-sdk/): Connects model providers, tools, structured output, and streaming UIs.
+- [LangChain](/integrations/langchain/): Provides model integrations and abstractions for building agents.
+- [OpenAI Agents SDK](/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
+- [LangGraph](/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
+- [LlamaIndex](/integrations/llamaindex/): Builds agents and retrieval applications over external data.
+- [Claude Agent SDK](/integrations/claude-agent-sdk/): Builds applications around Claude's tool-using agent loop.

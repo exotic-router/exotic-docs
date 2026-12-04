@@ -10,11 +10,11 @@ One key, sent the way your SDK already sends it. The gateway reads it from the h
 
 ## Your key {#key}
 
-Keys are made on the [API keys](/dashboard/keys/) page. A key starts with `sk-er-` and belongs to your account: every key spends from the same balance, so give each tool or server a key of its own and name it for where it is used.
+Keys are made on the [API keys](https://exoticrouter.com/dashboard/keys/) page. A key starts with `sk-er-` and belongs to your account: every key spends from the same balance, so give each tool or server a key of its own and name it for where it is used.
 
 - An account can hold up to 50 keys.
 - A key can be switched off, switched back on, or deleted. A change takes up to about half a minute to take effect everywhere.
-- Each key has its own [rate limit](/docs/rate-limits/).
+- Each key has its own [rate limit](/rate-limits/).
 
 ## Where the key goes {#where}
 
@@ -35,9 +35,9 @@ Each SDK is given the gateway's address and adds its own paths to it.
 
 | Client | Base URL | It then calls |
 | --- | --- | --- |
-| [OpenAI SDK](/docs/openai-sdk/) | `https://api.exoticrouter.com/v1` | `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`, … |
-| [Anthropic SDK](/docs/anthropic-sdk/) | `https://api.exoticrouter.com` | `/v1/messages` |
-| [Gemini SDK](/docs/gemini-sdk/) | `https://api.exoticrouter.com` | `/v1beta/models/{model}:generateContent` |
+| [OpenAI SDK](/openai-sdk/) | `https://api.exoticrouter.com/v1` | `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`, … |
+| [Anthropic SDK](/anthropic-sdk/) | `https://api.exoticrouter.com` | `/v1/messages` |
+| [Gemini SDK](/gemini-sdk/) | `https://api.exoticrouter.com` | `/v1beta/models/{model}:generateContent` |
 
 :::note
 An OpenAI client needs the address to end in `/v1`. Paths without it, such as `/chat/completions`, are not served.
@@ -74,7 +74,7 @@ curl https://api.exoticrouter.com/v1/balance \
 }
 ```
 
-A key with no credit behind it is still a valid key: its requests answer 402, not 401. [Errors](/docs/errors/) lists every status.
+A key with no credit behind it is still a valid key: its requests answer 402, not 401. [Errors](/errors/) lists every status.
 
 ## Calling from a browser {#browser}
 
@@ -82,5 +82,5 @@ The gateway answers requests from any origin, so a web page can call it. A key i
 
 ## Where next {#next}
 
-- [Models and ids](/docs/models/): How a model is named, and how to list what is live.
-- [Rate limits](/docs/rate-limits/): Requests per minute, per key.
+- [Models and ids](/models/): How a model is named, and how to list what is live.
+- [Rate limits](/rate-limits/): Requests per minute, per key.

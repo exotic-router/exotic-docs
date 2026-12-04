@@ -7,10 +7,9 @@ import { satteri } from '@astrojs/markdown-satteri';
 const group = (label, zh, slugs) => ({ label, translations: { 'zh-CN': zh }, items: slugs });
 
 export default defineConfig({
-	site: 'https://exoticrouter.com',
-	base: '/docs',
+	site: 'https://docs.exoticrouter.com',
 	trailingSlash: 'always',
-	// `## Heading {#id}` keeps the old site's anchors (/docs/models/#list) in both languages.
+	// `## Heading {#id}` keeps the old site's anchors (/models/#list) in both languages.
 	markdown: { processor: satteri({ features: { headingAttributes: true } }) },
 	integrations: [
 		starlight({

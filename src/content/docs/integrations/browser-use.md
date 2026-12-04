@@ -13,8 +13,8 @@ Lets agents interact with websites through a browser. Point it at ExoticRouter w
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -34,8 +34,8 @@ The setting is described in [Browser Use's own documentation](https://docs.brows
 
 ## More automation {#more}
 
-- [n8n](/docs/integrations/n8n/): Builds automation workflows with agents and model-powered nodes.
-- [Dify](/docs/integrations/dify/): Designs model applications, retrieval systems, and agent workflows.
-- [LiteLLM proxy](/docs/integrations/litellm/): Provides a proxy and SDK for calling multiple model providers.
-- [Flowise](/docs/integrations/flowise/): Builds model pipelines and agent workflows visually.
-- [Langflow](/docs/integrations/langflow/): Uses a visual editor to assemble model and agent workflows.
+- [n8n](/integrations/n8n/): Builds automation workflows with agents and model-powered nodes.
+- [Dify](/integrations/dify/): Designs model applications, retrieval systems, and agent workflows.
+- [LiteLLM proxy](/integrations/litellm/): Provides a proxy and SDK for calling multiple model providers.
+- [Flowise](/integrations/flowise/): Builds model pipelines and agent workflows visually.
+- [Langflow](/integrations/langflow/): Uses a visual editor to assemble model and agent workflows.

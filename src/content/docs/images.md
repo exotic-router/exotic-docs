@@ -38,7 +38,7 @@ const result = await client.images.generate({
 console.log(result.data?.[0]?.url);
 ```
 
-- `model` has to be an image model: one whose `formats` in the [list of models](/docs/models/#list) has `images`.
+- `model` has to be an image model: one whose `formats` in the [list of models](/models/#list) has `images`.
 - `n` asks for more than one image. The rest of the body, `size` and `quality` for instance, goes to the model untouched; which of them a model acts on depends on the model.
 
 ## The answer {#answer}
@@ -110,13 +110,13 @@ console.log(result.data?.[0]?.url);
 
 ## What it costs {#price}
 
-An image model's `per_request` in the [list of models](/docs/models/#list) is its price per image. You are charged when the image is made; a generation that fails costs nothing.
+An image model's `per_request` in the [list of models](/models/#list) is its price per image. You are charged when the image is made; a generation that fails costs nothing.
 
 :::note
-Before it starts, a request has to be covered by the balance at the most it could cost, which for large sizes can be above the listed price. What is charged afterwards is the actual cost, never more than was held. See [Billing](/docs/billing/#held).
+Before it starts, a request has to be covered by the balance at the most it could cost, which for large sizes can be above the listed price. What is charged afterwards is the actual cost, never more than was held. See [Billing](/billing/#held).
 :::
 
 ## Where next {#next}
 
-- [Videos](/docs/videos/): Start a video, wait for it, fetch it.
-- [Errors](/docs/errors/): Including the ones that arrive after a 200.
+- [Videos](/videos/): Start a video, wait for it, fetch it.
+- [Errors](/errors/): Including the ones that arrive after a 200.

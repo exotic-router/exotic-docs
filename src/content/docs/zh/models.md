@@ -10,7 +10,7 @@ head:
 
 ## 模型 ID {#ids}
 
-每个模型有一个 ID：厂商、斜杠、模型名，全部小写。`anthropic/claude-sonnet-5-5`、`openai/gpt-6.2-astra`、`google/gemini-4-neon` 都是 ID。[模型页面](/zh/models/)列出了全部模型和当天的价格。
+每个模型有一个 ID：厂商、斜杠、模型名，全部小写。`anthropic/claude-sonnet-5-5`、`openai/gpt-6.2-astra`、`google/gemini-4-neon` 都是 ID。[模型页面](https://exoticrouter.com/zh/models/)列出了全部模型和当天的价格。
 
 网关也认得几种简写和旧写法，因为很多工具会这样发送：
 
@@ -78,7 +78,7 @@ for await (const model of client.models.list()) {
 | `created` | `integer` | 模型加入模型库的时间，unix 秒。不是厂商的发布日期。 |
 | `context_length` | `integer` | 模型能读取的 token 数，提示词和回答合计。非文本模型为 0。 |
 | `max_output_tokens` | `integer` | 模型能输出的最长回答。非文本模型为 0。 |
-| `pricing` | `object` | `input_per_mtok` 和 `output_per_mtok` 是每百万 token 的美元价格；`per_request` 是每次请求的美元价格，图像模型则是每张图；`currency` 为 `USD`。具体怎么计算见[计费](/docs/zh/billing/)。 |
+| `pricing` | `object` | `input_per_mtok` 和 `output_per_mtok` 是每百万 token 的美元价格；`per_request` 是每次请求的美元价格，图像模型则是每张图；`currency` 为 `USD`。具体怎么计算见[计费](/zh/billing/)。 |
 | `capabilities` | `object` | 三个布尔值：`tools`、`vision`、`reasoning`，表示模型是否支持工具调用、读取图像、先思考再回答。仅供参考，不是保证。 |
 | `formats` | `string[]` | 模型支持的 API。见下一节。 |
 
@@ -88,15 +88,15 @@ for await (const model of client.models.list()) {
 
 | `formats` 的值 | 接口 |
 | --- | --- |
-| `chat` | [`POST /v1/chat/completions`](/docs/zh/chat-completions/) |
-| `messages` | [`POST /v1/messages`](/docs/zh/messages/) |
-| `responses` | [`POST /v1/responses`](/docs/zh/responses/) |
-| `gemini` | [`POST /v1beta/models/{model}:generateContent`](/docs/zh/gemini/) |
-| `embeddings` | [`POST /v1/embeddings`](/docs/zh/embeddings/) |
-| `images` | [`POST /v1/images/generations`](/docs/zh/images/), `/v1/images/edits` |
-| `videos` | [`POST /v1/videos`](/docs/zh/videos/) |
-| `speech` | [`POST /v1/audio/speech`](/docs/zh/audio/) |
-| `transcriptions` | [`POST /v1/audio/transcriptions`](/docs/zh/audio/) |
+| `chat` | [`POST /v1/chat/completions`](/zh/chat-completions/) |
+| `messages` | [`POST /v1/messages`](/zh/messages/) |
+| `responses` | [`POST /v1/responses`](/zh/responses/) |
+| `gemini` | [`POST /v1beta/models/{model}:generateContent`](/zh/gemini/) |
+| `embeddings` | [`POST /v1/embeddings`](/zh/embeddings/) |
+| `images` | [`POST /v1/images/generations`](/zh/images/), `/v1/images/edits` |
+| `videos` | [`POST /v1/videos`](/zh/videos/) |
+| `speech` | [`POST /v1/audio/speech`](/zh/audio/) |
+| `transcriptions` | [`POST /v1/audio/transcriptions`](/zh/audio/) |
 
 一般来说，所有文本模型都支持 Chat Completions；Claude 模型还支持 Messages，OpenAI 模型支持 Responses，Gemini 模型支持 Google 自己的格式。图像、视频和语音模型只在各自的接口上提供。这条规律有例外，以模型的 `formats` 为准。
 
@@ -120,5 +120,5 @@ curl https://api.exoticrouter.com/v1/models/anthropic/claude-sonnet-5-5
 
 ## 接下来 {#next}
 
-- [接口](/docs/zh/endpoints/)：网关提供的全部路径。
-- [计费与余额](/docs/zh/billing/)：列表里的价格如何变成实际扣费。
+- [接口](/zh/endpoints/)：网关提供的全部路径。
+- [计费与余额](/zh/billing/)：列表里的价格如何变成实际扣费。

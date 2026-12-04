@@ -38,7 +38,7 @@ const response = await client.responses.create({
 console.log(response.output_text);
 ```
 
-示例使用 OpenAI SDK，Base URL 设为 `https://api.exoticrouter.com/v1`，设置方法见 [OpenAI SDK](/docs/zh/openai-sdk/)。
+示例使用 OpenAI SDK，Base URL 设为 `https://api.exoticrouter.com/v1`，设置方法见 [OpenAI SDK](/zh/openai-sdk/)。
 
 ## 哪些内容会被转发 {#passed}
 
@@ -48,7 +48,7 @@ console.log(response.output_text);
 
 ## 返回内容 {#answer}
 
-返回的是 OpenAI 的 response 对象，其中的 `model` 是模型的完整 ID。`usage` 是模型自己的统计；[计费](/docs/zh/billing/#input)用的输入 token 数是网关自己的计数，可能与它不同。
+返回的是 OpenAI 的 response 对象，其中的 `model` 是模型的完整 ID。`usage` 是模型自己的统计；[计费](/zh/billing/#input)用的输入 token 数是网关自己的计数，可能与它不同。
 
 ## 流式输出 {#streaming}
 
@@ -77,17 +77,17 @@ for await (const event of stream) {
 ```
 
 - 模型没有输出时，网关每 15 秒发送一行注释 `: keep-alive`。
-- 如果模型在流开始之后出错，流会以一个名为 `error` 的事件结束，内容是一个[错误对象](/docs/zh/errors/#shapes)。
+- 如果模型在流开始之后出错，流会以一个名为 `error` 的事件结束，内容是一个[错误对象](/zh/errors/#shapes)。
 
 ## 自己保存对话 {#state}
 
 这里只提供创建 response 的接口。已存储的 response 无法获取、取消或删除，所以不要依赖 `store` 或 `previous_response_id`：每次请求都把到目前为止的对话一起发送。
 
 :::note
-这个接口的错误采用 OpenAI 的格式。所有状态码见[错误](/docs/zh/errors/)。
+这个接口的错误采用 OpenAI 的格式。所有状态码见[错误](/zh/errors/)。
 :::
 
 ## 接下来 {#next}
 
-- [Codex](/docs/zh/integrations/openai-codex/)：使用这种格式的编程智能体。
-- [Chat Completions](/docs/zh/chat-completions/)：所有文本模型都支持的格式。
+- [Codex](/zh/integrations/openai-codex/)：使用这种格式的编程智能体。
+- [Chat Completions](/zh/chat-completions/)：所有文本模型都支持的格式。

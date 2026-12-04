@@ -57,11 +57,11 @@ const message = await client.messages.create({
 console.log(message.content[0].type === "text" ? message.content[0].text : "");
 ```
 
-The Anthropic SDK takes the gateway's address without `/v1`: it adds the path itself. [Anthropic SDK](/docs/anthropic-sdk/) has the setup.
+The Anthropic SDK takes the gateway's address without `/v1`: it adds the path itself. [Anthropic SDK](/anthropic-sdk/) has the setup.
 
 ## What is passed on {#passed}
 
-- `model` has to be there. Every text model answers on this endpoint: the Claude models take the request as you send it, and any other (`openai/gpt-6.2-astra`, a Gemini or DeepSeek model) has it translated to Chat Completions by the gateway and answers in this format. Any [spelling](/docs/models/#ids) the gateway understands works, `claude-sonnet-5-5` included.
+- `model` has to be there. Every text model answers on this endpoint: the Claude models take the request as you send it, and any other (`openai/gpt-6.2-astra`, a Gemini or DeepSeek model) has it translated to Chat Completions by the gateway and answers in this format. Any [spelling](/models/#ids) the gateway understands works, `claude-sonnet-5-5` included.
 - On a Claude model the rest of the body goes to the model untouched, fields the gateway does not know included: `system`, `tools`, `thinking`, `metadata` and so on.
 - `max_tokens` is part of the format and has to be there.
 - Of the request's headers, `anthropic-version` and `anthropic-beta` are passed on, with `content-type` and `accept`. Without an `anthropic-version` the gateway sends `2023-06-01`. Other headers are not passed on.
@@ -84,7 +84,7 @@ The Anthropic SDK takes the gateway's address without `/v1`: it adds the path it
 ```
 
 - It is Anthropic's message object. `model` is the model's full id and `id` is the gateway's own.
-- `usage` is the model's own report. The input figure you are [billed](/docs/billing/#input) on is the gateway's own count and can differ from it.
+- `usage` is the model's own report. The input figure you are [billed](/billing/#input) on is the gateway's own count and can differ from it.
 
 ## Streaming {#streaming}
 
@@ -127,7 +127,7 @@ On this endpoint errors are shaped the way Anthropic shapes them, so the SDK rai
 }
 ```
 
-The `type` follows the status: `authentication_error` for 401, `billing_error` for 402, `rate_limit_error` for 429, `overloaded_error` for 503. A request the model itself refuses, a tool schema it does not accept for instance, answers 400 with the model's own reason. A prompt too long for the model says so in Anthropic's words, with the numbers. [Errors](/docs/errors/) lists them all.
+The `type` follows the status: `authentication_error` for 401, `billing_error` for 402, `rate_limit_error` for 429, `overloaded_error` for 503. A request the model itself refuses, a tool schema it does not accept for instance, answers 400 with the model's own reason. A prompt too long for the model says so in Anthropic's words, with the numbers. [Errors](/errors/) lists them all.
 
 :::note
 Counting tokens (`/v1/messages/count_tokens`) is answered by the gateway itself, free: an estimate from its own count, scaled to Claude's tokenizer. Message batches are not served.
@@ -135,5 +135,5 @@ Counting tokens (`/v1/messages/count_tokens`) is answered by the gateway itself,
 
 ## Where next {#next}
 
-- [Anthropic SDK](/docs/anthropic-sdk/): Python and TypeScript, with the base URL changed.
-- [Claude Code](/docs/integrations/claude-code/): The agent that speaks this format.
+- [Anthropic SDK](/anthropic-sdk/): Python and TypeScript, with the base URL changed.
+- [Claude Code](/integrations/claude-code/): The agent that speaks this format.

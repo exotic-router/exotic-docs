@@ -10,60 +10,60 @@ ExoticRouter speaks the OpenAI, Anthropic and Gemini APIs. Keep the SDK or the t
 
 ## The base URL {#base}
 
-One key works with all three. Each SDK sends it in the header it always has, and the gateway reads it there. See [Authentication](/docs/authentication/).
+One key works with all three. Each SDK sends it in the header it always has, and the gateway reads it there. See [Authentication](/authentication/).
 
 | SDK | Base URL | Models |
 | --- | --- | --- |
-| [OpenAI SDK](/docs/openai-sdk/) | `https://api.exoticrouter.com/v1` | Every model in the catalogue |
-| [Anthropic SDK](/docs/anthropic-sdk/) | `https://api.exoticrouter.com` | The Claude models |
-| [Gemini SDK](/docs/gemini-sdk/) | `https://api.exoticrouter.com` | The Gemini models |
+| [OpenAI SDK](/openai-sdk/) | `https://api.exoticrouter.com/v1` | Every model in the catalogue |
+| [Anthropic SDK](/anthropic-sdk/) | `https://api.exoticrouter.com` | The Claude models |
+| [Gemini SDK](/gemini-sdk/) | `https://api.exoticrouter.com` | The Gemini models |
 
 ## In these docs {#parts}
 
-### [Quickstart](/docs/quickstart/)
+### [Quickstart](/quickstart/)
 
 A key, a base URL and a first request, in cURL, Python or TypeScript.
 
-- [Quickstart](/docs/quickstart/)
-- [Authentication](/docs/authentication/)
-- [Models and ids](/docs/models/)
+- [Quickstart](/quickstart/)
+- [Authentication](/authentication/)
+- [Models and ids](/models/)
 
-### [API reference](/docs/endpoints/)
+### [API reference](/endpoints/)
 
 Every path the gateway serves, in each lab's own format.
 
-- [Endpoints](/docs/endpoints/)
-- [Chat Completions](/docs/chat-completions/)
-- [Messages](/docs/messages/)
-- [Responses](/docs/responses/)
-- [Gemini](/docs/gemini/)
+- [Endpoints](/endpoints/)
+- [Chat Completions](/chat-completions/)
+- [Messages](/messages/)
+- [Responses](/responses/)
+- [Gemini](/gemini/)
 
-### [SDKs](/docs/openai-sdk/)
+### [SDKs](/openai-sdk/)
 
 The client you already use, with its base URL changed.
 
-- [OpenAI SDK](/docs/openai-sdk/)
-- [Anthropic SDK](/docs/anthropic-sdk/)
-- [Gemini SDK](/docs/gemini-sdk/)
+- [OpenAI SDK](/openai-sdk/)
+- [Anthropic SDK](/anthropic-sdk/)
+- [Gemini SDK](/gemini-sdk/)
 
-### [Images, video and voice](/docs/images/)
+### [Images, video and voice](/images/)
 
 The models that make pictures, clips and speech, and the ones that listen.
 
-- [Images](/docs/images/)
-- [Videos](/docs/videos/)
-- [Audio](/docs/audio/)
-- [Embeddings](/docs/embeddings/)
+- [Images](/images/)
+- [Videos](/videos/)
+- [Audio](/audio/)
+- [Embeddings](/embeddings/)
 
-### [Account and limits](/docs/billing/)
+### [Account and limits](/billing/)
 
 How a request is priced, how fast a key may go, and what an error means.
 
-- [Billing and balance](/docs/billing/)
-- [Rate limits](/docs/rate-limits/)
-- [Errors](/docs/errors/)
+- [Billing and balance](/billing/)
+- [Rate limits](/rate-limits/)
+- [Errors](/errors/)
 
-### [Integrations](/docs/integrations/)
+### [Integrations](/integrations/)
 
 Setup for 83 coding agents, editors, frameworks and apps: if it takes a base URL and a key, it runs here.
 
@@ -71,17 +71,17 @@ Setup for 83 coding agents, editors, frameworks and apps: if it takes a base URL
 
 Each guide has the values to enter and where they go, checked against the tool's own documentation.
 
-- [Claude Code](/docs/integrations/claude-code/)
-- [Codex](/docs/integrations/openai-codex/)
-- [OpenCode](/docs/integrations/opencode/)
-- [Cline](/docs/integrations/cline/)
-- [Gemini CLI](/docs/integrations/gemini-cli/)
-- [Aider](/docs/integrations/aider/)
-- [Continue](/docs/integrations/continue/)
-- [Zed](/docs/integrations/zed/)
-- [GitHub Copilot CLI](/docs/integrations/github-copilot/)
-- [Open WebUI](/docs/integrations/open-webui/)
-- [n8n](/docs/integrations/n8n/)
-- [LangChain](/docs/integrations/langchain/)
+- [Claude Code](/integrations/claude-code/)
+- [Codex](/integrations/openai-codex/)
+- [OpenCode](/integrations/opencode/)
+- [Cline](/integrations/cline/)
+- [Gemini CLI](/integrations/gemini-cli/)
+- [Aider](/integrations/aider/)
+- [Continue](/integrations/continue/)
+- [Zed](/integrations/zed/)
+- [GitHub Copilot CLI](/integrations/github-copilot/)
+- [Open WebUI](/integrations/open-webui/)
+- [n8n](/integrations/n8n/)
+- [LangChain](/integrations/langchain/)
 
-[All 83 integrations](/docs/integrations/)
+[All 83 integrations](/integrations/)

@@ -15,8 +15,8 @@ Designs model applications, retrieval systems, and agent workflows. Point it at 
 | Base URL, OpenAI-compatible API | `https://api.exoticrouter.com/v1` |
 | Base URL, Anthropic API | `https://api.exoticrouter.com` |
 | Base URL, Gemini API | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -34,7 +34,7 @@ A tool that adds `/v1` to the address by itself is given `https://api.exoticrout
 Dify does not list models by itself, so add each one you want in the same way. Any id from the models page works as the Model Name.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=dify) in the dashboard writes this for Dify with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=dify) in the dashboard writes this for Dify with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -49,8 +49,8 @@ The setting is described in [Dify's own documentation](https://docs.dify.ai/en/u
 
 ## More automation {#more}
 
-- [n8n](/docs/integrations/n8n/): Builds automation workflows with agents and model-powered nodes.
-- [LiteLLM proxy](/docs/integrations/litellm/): Provides a proxy and SDK for calling multiple model providers.
-- [Flowise](/docs/integrations/flowise/): Builds model pipelines and agent workflows visually.
-- [Langflow](/docs/integrations/langflow/): Uses a visual editor to assemble model and agent workflows.
-- [Browser Use](/docs/integrations/browser-use/): Lets agents interact with websites through a browser.
+- [n8n](/integrations/n8n/): Builds automation workflows with agents and model-powered nodes.
+- [LiteLLM proxy](/integrations/litellm/): Provides a proxy and SDK for calling multiple model providers.
+- [Flowise](/integrations/flowise/): Builds model pipelines and agent workflows visually.
+- [Langflow](/integrations/langflow/): Uses a visual editor to assemble model and agent workflows.
+- [Browser Use](/integrations/browser-use/): Lets agents interact with websites through a browser.

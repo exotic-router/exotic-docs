@@ -13,8 +13,8 @@ Gives a model a software engineering environment for repository tasks. Point it 
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -34,9 +34,9 @@ The setting is described in [SWE-agent's own documentation](https://swe-agent.co
 
 ## More coding agents {#more}
 
-- [Claude Code](/docs/integrations/claude-code/): Works on a codebase from the terminal, IDE, or web.
-- [Codex](/docs/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
-- [OpenCode](/docs/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
-- [Kilo Code](/docs/integrations/kilo/): Open-source coding agent for editing and working with repositories.
-- [Qwen Code](/docs/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
-- [Gemini CLI](/docs/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.
+- [Claude Code](/integrations/claude-code/): Works on a codebase from the terminal, IDE, or web.
+- [Codex](/integrations/openai-codex/): Works on software engineering tasks through a coding agent.
+- [OpenCode](/integrations/opencode/): Runs an open-source coding agent with configurable model providers.
+- [Kilo Code](/integrations/kilo/): Open-source coding agent for editing and working with repositories.
+- [Qwen Code](/integrations/qwen-code/): Runs the Qwen coding agent in a terminal.
+- [Gemini CLI](/integrations/gemini-cli/): Brings Google's Gemini agent into a terminal.

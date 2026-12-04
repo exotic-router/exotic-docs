@@ -65,15 +65,15 @@ head:
 | 400 | `context_length_exceeded` | 提示词超出了模型的上下文窗口 | 缩短输入，或调低 `max_tokens` |
 | 400 | `content_filter` | 模型的内容过滤器拦截了请求 | 修改提示词 |
 | 400 | `request_rejected` | 模型拒绝了这个请求，通常是因为某个参数不被支持 | 对照模型检查参数 |
-| 401 | `missing_api_key` | 请求里没有密钥 | 带上[密钥](/docs/zh/authentication/) |
+| 401 | `missing_api_key` | 请求里没有密钥 | 带上[密钥](/zh/authentication/) |
 | 401 | `invalid_api_key` | 密钥不存在、已停用或已删除 | 换用有效的密钥 |
-| 402 | `insufficient_balance` | 余额不足以支付这个请求 | [充值](/zh/dashboard/billing/)，或调低 `max_tokens` |
-| 404 | `model_not_found` | 模型不存在，或者该模型不支持这个接口 | 在[列表](/docs/zh/models/#list)里核对 ID 和它的 `formats` |
+| 402 | `insufficient_balance` | 余额不足以支付这个请求 | [充值](https://exoticrouter.com/zh/dashboard/billing/)，或调低 `max_tokens` |
+| 404 | `model_not_found` | 模型不存在，或者该模型不支持这个接口 | 在[列表](/zh/models/#list)里核对 ID 和它的 `formats` |
 | 404 | `not_found` | 路径不存在，或者视频 id、文件链接无法打开 | 检查地址 |
 | 405 | `method_not_allowed` | 路径存在，但不支持该请求方法 | 使用正确的请求方法 |
-| 409 | `not_ready` | 视频尚未生成完成 | 查询[状态](/docs/zh/videos/#status)并等待 |
+| 409 | `not_ready` | 视频尚未生成完成 | 查询[状态](/zh/videos/#status)并等待 |
 | 413 | `request_too_large` | 请求对模型来说太大 | 减少发送的内容 |
-| 429 | `rate_limit_exceeded` | 密钥超出了[每分钟的请求数上限](/docs/zh/rate-limits/) | 等待 `retry-after` 指定的秒数后重试 |
+| 429 | `rate_limit_exceeded` | 密钥超出了[每分钟的请求数上限](/zh/rate-limits/) | 等待 `retry-after` 指定的秒数后重试 |
 | 500 | `internal_error` | 我们这边出了故障 | 重试 |
 | 503 | `model_unavailable` | 模型暂时无法回答 | 等待 `retry-after` 指定的秒数后重试，或换用其他模型 |
 | 503 | `service_unavailable` | 网关暂时无法访问 | 等待 `retry-after` 指定的秒数后重试 |
@@ -100,7 +100,7 @@ data: {"id":"chatcmpl-8Zr0…","object":"chat.completion.chunk","choices":[{"ind
 data: {"error":{"message":"The model is temporarily unavailable. Please retry shortly.","type":"api_error","param":null,"code":"model_unavailable"}}
 ```
 
-所以，没有以结束标记（`[DONE]`、`message_stop`、`response.completed`）收尾的流就是没有完成。已经生成的部分会[扣费](/docs/zh/billing/#charged)。
+所以，没有以结束标记（`[DONE]`、`message_stop`、`response.completed`）收尾的流就是没有完成。已经生成的部分会[扣费](/zh/billing/#charged)。
 
 ## 哪些错误可以重试 {#retry}
 
@@ -118,5 +118,5 @@ OpenAI 和 Anthropic 的 SDK 会自动对 429 和 5xx 状态码重试几次。50
 
 ## 接下来 {#next}
 
-- [速率限制](/docs/zh/rate-limits/)：每个密钥每分钟的请求数。
-- [计费与余额](/docs/zh/billing/)：哪些情况会扣费。
+- [速率限制](/zh/rate-limits/)：每个密钥每分钟的请求数。
+- [计费与余额](/zh/billing/)：哪些情况会扣费。

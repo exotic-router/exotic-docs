@@ -10,11 +10,11 @@ head:
 
 ## 你的密钥 {#key}
 
-密钥在 [API 密钥](/zh/dashboard/keys/)页面创建。密钥以 `sk-er-` 开头，属于你的账号：所有密钥用的是同一个余额，所以最好给每个工具或服务器单独建一个密钥，并用它的用途来命名。
+密钥在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面创建。密钥以 `sk-er-` 开头，属于你的账号：所有密钥用的是同一个余额，所以最好给每个工具或服务器单独建一个密钥，并用它的用途来命名。
 
 - 一个账号最多可以有 50 个密钥。
 - 密钥可以停用、重新启用或删除。改动最多需要大约半分钟才会在所有地方生效。
-- 每个密钥有自己的[速率限制](/docs/zh/rate-limits/)。
+- 每个密钥有自己的[速率限制](/zh/rate-limits/)。
 
 ## 密钥放在哪里 {#where}
 
@@ -35,9 +35,9 @@ Chat Completions、余额查询，以及查询视频状态或下载视频时不�
 
 | 客户端 | Base URL | 之后它会请求 |
 | --- | --- | --- |
-| [OpenAI SDK](/docs/zh/openai-sdk/) | `https://api.exoticrouter.com/v1` | `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`, … |
-| [Anthropic SDK](/docs/zh/anthropic-sdk/) | `https://api.exoticrouter.com` | `/v1/messages` |
-| [Gemini SDK](/docs/zh/gemini-sdk/) | `https://api.exoticrouter.com` | `/v1beta/models/{model}:generateContent` |
+| [OpenAI SDK](/zh/openai-sdk/) | `https://api.exoticrouter.com/v1` | `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`, … |
+| [Anthropic SDK](/zh/anthropic-sdk/) | `https://api.exoticrouter.com` | `/v1/messages` |
+| [Gemini SDK](/zh/gemini-sdk/) | `https://api.exoticrouter.com` | `/v1beta/models/{model}:generateContent` |
 
 :::note
 OpenAI 客户端的地址必须以 `/v1` 结尾。不带它的路径（比如 `/chat/completions`）不提供服务。
@@ -74,7 +74,7 @@ curl https://api.exoticrouter.com/v1/balance \
 }
 ```
 
-账号没有余额时，密钥仍然有效：请求返回的是 402，不是 401。[错误](/docs/zh/errors/)页面列出了所有状态码。
+账号没有余额时，密钥仍然有效：请求返回的是 402，不是 401。[错误](/zh/errors/)页面列出了所有状态码。
 
 ## 从浏览器调用 {#browser}
 
@@ -82,5 +82,5 @@ curl https://api.exoticrouter.com/v1/balance \
 
 ## 接下来 {#next}
 
-- [模型与 ID](/docs/zh/models/)：模型怎么命名，怎么列出当前可用的模型。
-- [速率限制](/docs/zh/rate-limits/)：每个密钥每分钟的请求数。
+- [模型与 ID](/zh/models/)：模型怎么命名，怎么列出当前可用的模型。
+- [速率限制](/zh/rate-limits/)：每个密钥每分钟的请求数。

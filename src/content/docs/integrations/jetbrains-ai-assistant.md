@@ -13,8 +13,8 @@ Adds code suggestions and AI chat to JetBrains IDEs. Point it at ExoticRouter wi
 | Setting | Value |
 | --- | --- |
 | Base URL | `https://api.exoticrouter.com/v1` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -35,7 +35,7 @@ A tool that adds `/v1` to the address by itself is given `https://api.exoticrout
 Open AI Chat and the model selector: the models are listed in a section of their own. Any model id from the models page works.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=jetbrains-ai-assistant) in the dashboard writes this for JetBrains AI Assistant with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=jetbrains-ai-assistant) in the dashboard writes this for JetBrains AI Assistant with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -46,8 +46,8 @@ The setting is described in [JetBrains AI Assistant's own documentation](https:/
 
 ## More editors {#more}
 
-- [Cline](/docs/integrations/cline/): Reads and edits project files and runs developer tools through an agent.
-- [Continue](/docs/integrations/continue/): Runs configurable AI checks and coding workflows on repositories.
-- [Zed](/docs/integrations/zed/): Integrates coding agents and editing into a collaborative editor.
-- [VS Code](/docs/integrations/vs-code/)
-- [TRAE](/docs/integrations/trae/): AI development environment for planning and editing software.
+- [Cline](/integrations/cline/): Reads and edits project files and runs developer tools through an agent.
+- [Continue](/integrations/continue/): Runs configurable AI checks and coding workflows on repositories.
+- [Zed](/integrations/zed/): Integrates coding agents and editing into a collaborative editor.
+- [VS Code](/integrations/vs-code/)
+- [TRAE](/integrations/trae/): AI development environment for planning and editing software.

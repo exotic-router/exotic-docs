@@ -14,8 +14,8 @@ head:
 | --- | --- |
 | Base URL（OpenAI 兼容 API） | `https://api.exoticrouter.com/v1` |
 | Base URL（Anthropic API） | `https://api.exoticrouter.com` |
-| API 密钥 | 你的密钥，在 [API 密钥](/zh/dashboard/keys/)页面 |
-| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](/zh/models/) |
+| API 密钥 | 你的密钥，在 [API 密钥](https://exoticrouter.com/zh/dashboard/keys/)页面 |
+| 模型 | 模型 ID，例如 `anthropic/claude-sonnet-5-5`，见[模型页面](https://exoticrouter.com/zh/models/) |
 
 如果工具会自己在地址后面加 `/v1`，就填 `https://api.exoticrouter.com`。
 
@@ -88,7 +88,7 @@ model_list:
 代理列出的 ID 和模型页面上的一样。调用它时用它自己的 master key，不要用你的 ExoticRouter 密钥。
 
 :::note
-已经登录？控制台里的[接入](/zh/dashboard/setup/?tool=litellm)页面会为 LiteLLM proxy 生成这份配置，自动填好你的密钥和当前可用的模型。
+已经登录？控制台里的[接入](https://exoticrouter.com/zh/dashboard/setup/?tool=litellm)页面会为 LiteLLM proxy 生成这份配置，自动填好你的密钥和当前可用的模型。
 :::
 
 ## 它能用哪些模型 {#models}
@@ -102,8 +102,8 @@ model_list:
 
 ## 更多自动化 {#more}
 
-- [n8n](/docs/zh/integrations/n8n/)：用智能体和模型节点搭建自动化工作流。
-- [Dify](/docs/zh/integrations/dify/)：设计模型应用、检索系统和智能体工作流。
-- [Flowise](/docs/zh/integrations/flowise/)：用可视化的方式搭建模型流水线和智能体工作流。
-- [Langflow](/docs/zh/integrations/langflow/)：用可视化编辑器组装模型和智能体工作流。
-- [Browser Use](/docs/zh/integrations/browser-use/)：让智能体通过浏览器操作网站。
+- [n8n](/zh/integrations/n8n/)：用智能体和模型节点搭建自动化工作流。
+- [Dify](/zh/integrations/dify/)：设计模型应用、检索系统和智能体工作流。
+- [Flowise](/zh/integrations/flowise/)：用可视化的方式搭建模型流水线和智能体工作流。
+- [Langflow](/zh/integrations/langflow/)：用可视化编辑器组装模型和智能体工作流。
+- [Browser Use](/zh/integrations/browser-use/)：让智能体通过浏览器操作网站。

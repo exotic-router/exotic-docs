@@ -38,7 +38,7 @@ const result = await client.images.generate({
 console.log(result.data?.[0]?.url);
 ```
 
-- `model` 必须是图像模型，也就是[模型列表](/docs/zh/models/#list)里 `formats` 包含 `images` 的模型。
+- `model` 必须是图像模型，也就是[模型列表](/zh/models/#list)里 `formats` 包含 `images` 的模型。
 - `n` 用来一次请求多张图。请求体的其余部分（比如 `size` 和 `quality`）会原样传给模型；模型是否支持这些参数，取决于模型本身。
 
 ## 返回内容 {#answer}
@@ -110,13 +110,13 @@ console.log(result.data?.[0]?.url);
 
 ## 费用 {#price}
 
-图像模型在[模型列表](/docs/zh/models/#list)里的 `per_request` 就是每张图的价格。图像生成成功后才会扣费，失败的生成不收费。
+图像模型在[模型列表](/zh/models/#list)里的 `per_request` 就是每张图的价格。图像生成成功后才会扣费，失败的生成不收费。
 
 :::note
-请求开始之前，余额必须能覆盖它可能产生的最高费用；对于大尺寸图像，这个金额可能高于列表价格。实际扣除的是真实费用，不会超过预留的金额。见[计费](/docs/zh/billing/#held)。
+请求开始之前，余额必须能覆盖它可能产生的最高费用；对于大尺寸图像，这个金额可能高于列表价格。实际扣除的是真实费用，不会超过预留的金额。见[计费](/zh/billing/#held)。
 :::
 
 ## 接下来 {#next}
 
-- [视频](/docs/zh/videos/)：发起视频任务，等待完成，下载结果。
-- [错误](/docs/zh/errors/)：包括那些在 200 之后才到达的错误。
+- [视频](/zh/videos/)：发起视频任务，等待完成，下载结果。
+- [错误](/zh/errors/)：包括那些在 200 之后才到达的错误。

@@ -101,5 +101,5 @@ A 429 from the gateway always means your key's own limit. A model that is busy o
 
 ## Where next {#next}
 
-- [Errors](/docs/errors/): What each status means and what to do about it.
-- [Billing and balance](/docs/billing/): How a request is priced.
+- [Errors](/errors/): What each status means and what to do about it.
+- [Billing and balance](/billing/): How a request is priced.

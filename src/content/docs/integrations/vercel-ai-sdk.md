@@ -15,8 +15,8 @@ Connects model providers, tools, structured output, and streaming UIs. Point it 
 | Base URL, OpenAI-compatible API | `https://api.exoticrouter.com/v1` |
 | Base URL, Anthropic API | `https://api.exoticrouter.com` |
 | Base URL, Gemini API | `https://api.exoticrouter.com` |
-| API key | Your key, from the [API keys](/dashboard/keys/) page |
-| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](/models/) |
+| API key | Your key, from the [API keys](https://exoticrouter.com/dashboard/keys/) page |
+| Model | An id such as `anthropic/claude-sonnet-5-5`, from the [models page](https://exoticrouter.com/models/) |
 
 A tool that adds `/v1` to the address by itself is given `https://api.exoticrouter.com` instead.
 
@@ -46,7 +46,7 @@ console.log(text);
 Install ai and @ai-sdk/openai-compatible first. Every model in the catalogue answers on this endpoint.
 
 :::note
-Signed in? [Setup](/dashboard/setup/?tool=vercel-ai-sdk) in the dashboard writes this for Vercel AI SDK with your key and the models that are live today filled in.
+Signed in? [Setup](https://exoticrouter.com/dashboard/setup/?tool=vercel-ai-sdk) in the dashboard writes this for Vercel AI SDK with your key and the models that are live today filled in.
 :::
 
 ## The models it can use {#models}
@@ -61,9 +61,9 @@ The setting is described in [Vercel AI SDK's own documentation](https://ai-sdk.d
 
 ## More frameworks and sdks {#more}
 
-- [LangChain](/docs/integrations/langchain/): Provides model integrations and abstractions for building agents.
-- [OpenAI Agents SDK](/docs/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
-- [LangGraph](/docs/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
-- [LlamaIndex](/docs/integrations/llamaindex/): Builds agents and retrieval applications over external data.
-- [Claude Agent SDK](/docs/integrations/claude-agent-sdk/): Builds applications around Claude's tool-using agent loop.
-- [Google Agent Development Kit](/docs/integrations/google-agent-development-kit/): Builds, evaluates, and deploys agents with Google's development toolkit.
+- [LangChain](/integrations/langchain/): Provides model integrations and abstractions for building agents.
+- [OpenAI Agents SDK](/integrations/openai-agents-sdk/): Builds agents with tools, handoffs, guardrails, and tracing.
+- [LangGraph](/integrations/langgraph/): Orchestrates stateful agent workflows as graphs.
+- [LlamaIndex](/integrations/llamaindex/): Builds agents and retrieval applications over external data.
+- [Claude Agent SDK](/integrations/claude-agent-sdk/): Builds applications around Claude's tool-using agent loop.
+- [Google Agent Development Kit](/integrations/google-agent-development-kit/): Builds, evaluates, and deploys agents with Google's development toolkit.
