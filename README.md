@@ -32,7 +32,7 @@ The pages under `integrations/` were generated once from the old site's tool lis
 
 ## Deploy
 
-Every push to `main` deploys to production through Vercel's GitHub integration (project `exotic-docs`).
+Every push to `main` deploys to production (`.github/workflows/deploy.yml`, Vercel project `exotic-docs`).
 By hand: `vercel deploy --prod`. DNS for `docs.exoticrouter.com` is in exotic-engine's terraform.
 
 ## Contributing
