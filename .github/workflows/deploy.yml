@@ -1,0 +1,15 @@
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: team_uHAypIJQaCwYFO4FrAZSMWEv
+      VERCEL_PROJECT_ID: prj_9l9Ik3IcmvtuZjccViAwsqqUvicV
+    steps:
+      - uses: actions/checkout@v4
+      - run: npx --yes vercel@latest deploy --prod --yes --token "${{ secrets.VERCEL_TOKEN }}"
